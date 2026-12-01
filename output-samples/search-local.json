@@ -1,0 +1,435 @@
+{
+  "search_parameters": {
+    "location_requested": "Austin, Texas, United States",
+    "location_resolved": "Austin,Texas,United States",
+    "uule_requested": null,
+    "gl_requested": null,
+    "domain_requested": "google.com",
+    "lat": null,
+    "lon": null,
+    "radius": null,
+    "google_parameters": {
+      "q": "coffee shops",
+      "gl": "us",
+      "hl": "en",
+      "num": "10",
+      "oq": "coffee shops",
+      "sourceid": "chrome",
+      "ie": "UTF-8",
+      "uule": "w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM"
+    }
+  },
+  "search_metadata": {
+    "fetch_source": "fallback",
+    "session_fingerprint": null,
+    "observed_location": null,
+    "observed_exit_country": null,
+    "requested_device": "desktop",
+    "custom_user_agent": false,
+    "fast_fallback": false
+  },
+  "search_information": {
+    "query_displayed": "coffee shops",
+    "total_results": 100,
+    "time_taken": 0.49,
+    "organic_results_state": "Results for exact spelling",
+    "url": "https://www.google.com/search?q=coffee+shops&gl=us&hl=en&num=10&oq=coffee+shops&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM"
+  },
+  "ai_overview": {
+    "text_blocks": [],
+    "references": [],
+    "page_token": "/async/folsrch?gl=us&hl=en&sourceid=chrome&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM&yv=3&cs=0&ei=pB4Pa9ORCd-tseMPhOmzmQo&async=_basejs:/xjs/_/js/k%3Dxjs.s.en.g2TgKxn-p4M.2023.O/am%3DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgEAAEAAAEgAIAAAAAAAAAAAAAAAAAAAAAAAAAACAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEIAABAAkAAAAAAAAAAAAAAAgAAIAAABAAAAAAAAAAGAAAAABAAQAEQAAAAAFAAAAAAAAAAAAAAAAAAAAAEAACEAAAAARIAAAAAACAAD_YMw3AABoAAAAAAAAUIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAIAFAAAAAAAQAACAABAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAACgAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAABAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAhAEAAAAAAAAAAAAKAIEfAACAAAAAAAAAAAEAAAAAAAAAAAAABAABAAAAAAAAQAAAABIAAADAAXg8wBBBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEggDmQBASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUNFTtgYABA/dg%3D0/br%3D1/ichc%3D1/rs%3DACT90oGUd7LmQn41oS0RLkNteE-9c1835w/cb%3Dloaded_h_0?cb%3D121509378,_basecss:/xjs/_/ss/k%3Dxjs.s.6x-hv4686ls.L.B1.O/am%3DEAAAAAAAAAAAAAACAAAAAAAAAAAAECCACAAAAAAAAAAAAAAAAAAAIAQAAgAAEAAAAAAAAAAAAAAAAAEAAAAAAAAgAUAAAAAAAAAAAAABAAAAAAAAAAAAEAgCAAAAAAAAAACAAgAAAAAAIQAaEAEABAAAAAAAAAAAAKDQBQAAAAUAAAAAAAB4wADAKwgAAAAAAAAAAAAIAAAAAAAgAAAkAAAAAAAAAAAAAAAgAAIAAAAAAAAAAAAAAAAAAAABAAQABQAAACCAAgAAQAAAACAAAAAAAAAAAECAAUAECAAAAAAAAAACAAAAAAAAAABwAAAAAAAAAAAAAAAAAAAAAABCAAAAAAABAAAAAAAAAAAIBgAAAAAACAYAAAAAAAMAAACAAAAgAAAAAAAAAAAAAAAgEgARAAAQAAAAAABgAAAAAAAAAAAAQAgAhFAIABAACgAAV4QCAABAgAAOABAACAAAAAAAUAgBIgAEAAAAAABAAAAAAAAAAAAAEAIAAAAAAQAAAAAAAAAAABBAAAAAAAAAAAABBAhAAMAIBABIihMgIAEECAAAAAEAAAQEBQAAAAAKEAgAAAAAAAAgAAAAABEAAAAAAAAAAAAAAAAAAAAAwCIAWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAE/br%3D1/cb%3Dloaded_h_0/rs%3DACT90oGFGh6DdBJZwogHm_RsY-5dOpCBRg?cb%3D121509378,_basecomb:/xjs/_/js/k%3Dxjs.s.en.g2TgKxn-p4M.2023.O/ck%3Dxjs.s.6x-hv4686ls.L.B1.O/am%3DEAAAAAAAAAAAAAACAAAAAAAAAAAAECCACAAAAAAAAAAAAAAAAAAAIAQAAgAAEAAAAAAAAAAAAAAAAAEAAAAAAAAgAUAAAAAAAAAAAAABAAAAAAAAAAAAEAgCAACAgEAAEACAEgAIAAAAIQAaEAEABAAAAAAAAAAAAKDQBSAAAAUAAAAAAAB4wADAKwgAAAAAAAAAAAAIAAAAEIAgBAAkAAAAAAAAAAAAAAAgAAIAAABAAAAAAAAAAGAAAAABAAQAFQAAACCFAgAAQAAAACAAAAAAAAAAAECACUAECAARIAAAAAACAAD_YMw3AAB4AAAAAAAAUIAAAAAAAAAAAABCAAAAAAABAAAAAAAAAIgIBgAAAAAACIYFAAAAAAMQAACAABAgAAAAAAAAAAAAAAAgEgARAAAQAAAAAABgAAAAAAAAAAAAQAgAhFAIABAACgAAV4QCAABggAAOABAACAAAAAAAUAgBIgAEAAAAAABQAAAAAAAAAAAAEAIAAAAAAQAAAAoAAAAAABBAAAAAAAAAAACBBAhAAMAIBABIihMgIAEECAAAhAEAAAQEBQAAAAAKEIkfAACAAAAgAAAAABEAAAAAAAAAAAAABAABAAAAwCIAWAAAABIAAADAAXg8wBBBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEggDmQFASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUNFTtgYABA/d%3D1/ed%3D1/dg%3D0/br%3D1/ujg%3D1/ichc%3D1/rs%3DACT90oE1W8CvP_rmO0C3Mt9vhTk-9fsXKw/cb%3Dloaded_h_0?cb%3D121509378,_fmt:madl,_id:B2Jtyd,_mado:ed&q=coffee+shops&mlro=0a4BKqx62GYemOGUmfefdLclSU0rrcEWABHHoYmWuY3ZHFSzSoVSbfajtLqzXlqRrxgHZFS02e8uOVZBswG7Btl4661Os4VfMFB7NOMjWWsBH3tCV_IPjypqAuu-Ux-jbzFeBrwtCmG9qZI&mlros=FprbCABwBX8&mrc=CAI4-gFQAGAAaABwAJgBAKABAKgBALABALoBAgUE2AEA4AEA6AEA&sca_esv=49bdcec4cccda363&mgtyp=101&snr=1&category=search-101",
+    "deferred": true
+  },
+  "ai_overview_status": null,
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Coffee Shop Austin, TX - Last Updated December 2026",
+      "link": "https://www.yelp.com/search?find_desc=Coffee+Shop&find_loc=Austin%2C+TX",
+      "displayed_link": "https://www.yelp.com › Food",
+      "snippet": "Coffee Shop Austin, TX · 1. Mazúr Coffee · 2. Flora Coffee · 3. Idlewild Coffee · 4. Palomino Coffee · 5. Terrible Love · 6. Daydreamer Coffee · 7. Hecho Amano ...",
+      "highlighted_keywords": [
+        "1. Mazúr Coffee"
+      ],
+      "source": "yelp.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAflBMVEX0DRX0AAr0AAD0BhD3U1j5ioz5lZf2R0z8xcb+6uv+9fX/+Pn93N31GiH6pKb////4fX/0AAX1LzX8wML4hIb0ERn1KTD+5eX5kJP3XmL4bnH+8PH91db3PkX1HSb7t7r3T1X9ztD3Zmn6qKv4anD1NTz5dnr7r7H3Wl77tLUFH9U+AAAA4UlEQVR4AbTRRWKAMBAFUPKRUmxwd+f+Fyyzwpf9m8iLR/r/CEB8EGRF1X7eVSj6r2FaeEXboT3mO8I1dzS8V5T9gBFcfSpCgxjlKH6qHOtECWQ71bPbzkKWkBdUwtZMSq6Iqga8hgKofK78rKKlomkRdUrPRuoZoXKXoSIKyCiG8bIsNOKUtZjGGLhtORtJGThZL7tDXt/fN3KzCXCKaaFiWXFTeAKuQUpfECXb44XRWkSTvdAe7/FADRH5/BL0mLn3MgrPoUXI95nTUpgm9i+J2W4RUqbN7z/G8QDpb/QAAKRZDoQhpaGVAAAAAElFTkSuQmCC",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": "https://www.google.com/goto?url=CAES8QIBxCJF14UzrKxsT3V-I7zwsX45iiIZC1mDqFNIE-XPpsQSE16skDoOHHbiO9Cz_znwRJ0FPFjB_DV97-JrZ5_3rVZKv3dmt-r4Uxak1l6MwLqADFETv0CftmrVfAqQCUpZe_OcU9IrLOBTuKQZ8zV7nj_L6YnbzSv60I82qqqJswD8dPHHdmlljdt_VYYuOEZ1XHJ3isHZ2jo5Ciu199ngtq2R65JrFLS0qx08WhkXOA66fUekX8YN6JTfgJkng6YaqrLQwG4MJqi12_Ciwx6-LGeohrNQhfF_4AGbrRoi5WsNiCWklHdH8_OEu-d9EzrtyZyqwPE2s8NCbeAx7ofo67bUSKxm2zz7FomlvVu2WQb-3sbG3t-OJCRGgrmCgX7FKGmpqLk49YuSaIkk-h5P5-jFprw2xFPtMvTXECq3dcR0IP6Qw3O7RgHoyHh7mB79jlE5BZY2DA6t2HNFjoYl-Fv4JVxgSrIFrVeh1kJTRYc&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "rank": 1,
+      "page_rank": 1,
+      "link_token": null,
+      "retry_after_seconds": null
+    },
+    {
+      "position": 2,
+      "title": "Best Coffee near Hot Spot Pizza & Restaurant in ... - Yelp",
+      "link": "https://www.google.com/goto?url=CAESmwEBxCJF16iv7X1mPEaZHbXLDoZST7XFiL2qp6atrXvc14gPZXwiKHTa3ZyDS5E5yvFLZEKKD4l2JH56PEhFAstzeYh2pcj2smFAS0SKBq-az5AvchIB8zWTXKiH7nZEqOnNXLCJv-2wUVDIROHP-LbkuC1y23XUpnEluwB8q9Xm4HjlCptohzDiKArTuBEJ2xOz4TGt4QMEaT_x4A&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "displayed_link": "https://www.yelp.com › Food › Coffee & Tea › Coffee",
+      "snippet": "1. Sleeping Bird Coffee · (76 reviews) · 3111 Miller Rd, Wilmington, DE 19802. (302) 570-7358 · Breakfast & Brunch · Coffee & Tea · Salad ; 2. Scout Cafe · (72 ...",
+      "highlighted_keywords": [
+        "Coffee"
+      ],
+      "source": "yelp.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAflBMVEX0DRX0AAr0AAD0BhD3U1j5ioz5lZf2R0z8xcb+6uv+9fX/+Pn93N31GiH6pKb////4fX/0AAX1LzX8wML4hIb0ERn1KTD+5eX5kJP3XmL4bnH+8PH91db3PkX1HSb7t7r3T1X9ztD3Zmn6qKv4anD1NTz5dnr7r7H3Wl77tLUFH9U+AAAA4UlEQVR4AbTRRWKAMBAFUPKRUmxwd+f+Fyyzwpf9m8iLR/r/CEB8EGRF1X7eVSj6r2FaeEXboT3mO8I1dzS8V5T9gBFcfSpCgxjlKH6qHOtECWQ71bPbzkKWkBdUwtZMSq6Iqga8hgKofK78rKKlomkRdUrPRuoZoXKXoSIKyCiG8bIsNOKUtZjGGLhtORtJGThZL7tDXt/fN3KzCXCKaaFiWXFTeAKuQUpfECXb44XRWkSTvdAe7/FADRH5/BL0mLn3MgrPoUXI95nTUpgm9i+J2W4RUqbN7z/G8QDpb/QAAKRZDoQhpaGVAAAAAElFTkSuQmCC",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": "https://www.google.com/goto?url=CAESugIBxCJF14BycEEkBiTGye4bvMjmXn9kzCBfo_qxrKq9FFFH212XfQOzTeGocn0Ro9CQLuvK0jnHQNR38HwWG7P7_FRlqfOpxml5KqFicJm8F2iwDAJ25pYuPATa04il8FP1y9ZmBGWDG8whTeRsYhB8Xmi8gsB3DYl0laPS-az6CNfMlj9YKZDZ5WOMmfH6MS3xxsBC-cdWq33LmI9F5kkiPuhYL7Lm0qfl7eRRHMvB8-CevletCXfVuFPGUmNRuG6T5JqV65lZ8OMbPIpYBjHZySxXZ124tkv4h-8jrDZJmHASjDVK0V0rVWaSjRO1h9rv2y2Lze5dPBAgNJcrokU8q955M2uPbCL36hda2KGHqv0Hg5uF-tDsMnpexdnEk8Y_Y6zp1SqZbrAO-6NMtBzK0dXR4WTfBTCeRA&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "rank": 2,
+      "page_rank": 2,
+      "link_token": "sbl1.MTc5NjE1Mjk5OHx8Q0FFU213RUJ4Q0pGMTZpdjdYMW1QRWFaSGJYTERvWlNUN1hGaUwycXA2YXRyWHZjMTRnUFpYd2lLSFRhM1p5RFM1RTV5dkZMWkVLS0Q0bDJKSDU2UEVoRkFzdHplWWgycGNqMnNtRkFTMFNLQnEtYXo1QXZjaElCOHpXVFhLaUg3blpFcU9uTlhMQ0p2LTJ3VVZESVJPSFAtTGJrdUMxeTIzWFVwbkVsdXdCOHE5WG00SGpsQ3B0b2h6RGlLQXJUdUJFSjJ4T3o0VEd0NFFNRWFUX3g0QXxDQUVTcGdFQnhDSkYxM1hKaDBnNm9IaDJ5akFtWmhwd1NRUUQ0aVg0WTlOaGVsX2xNbm83c2NOdmtLNWdKUHpDUXdJRW5YZklWVl9mb2l4Q0FKODFVUEZad21wS1NoN0dtX3pYSFNteV9MUnpqSkFVazlKS3hyTzF5VFRWZm9ac2VJX1dQNzhBUFdhdXRXMXJfakszMGhYVlp1eklINkNiaGxkaExfYkI1ZEkzY3JjSnFockt2Y2hsQ3BXc0tLNVgyTVFXSVJrbnhSd0Q4V1A4cGx3RGx5QmxWeXlHajlEY3FvMmV8MTc5NjE1MzAwNjV8.7qxrT7sfP2lC4q24rJ981w",
+      "retry_after_seconds": 8
+    },
+    {
+      "position": 3,
+      "title": "Top Coffee Spots Near Aurora, MO",
+      "link": "https://www.google.com/goto?url=CAESgAEBxCJF1_Zp4OGghJN9-QiAwptXyXyV54uFRGTeIZYNBc8sONZYkvAFRPch_H18kNkfOPX_Esxejjk3J0yLCyQt-ClJNKgSX5fdF3SkdxXpHvB080PsE7e_uVurBytya99MZQHICzncV6xbyS_IrNQUNf5LsCwXfe5_LO9yC2zOEA&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "displayed_link": "https://www.facebook.com › fb-answers › top-coffee-sp...",
+      "snippet": "If you ask locals where to get coffee around Aurora, one name keeps popping up — The Garden Exchange on Olive Street — plus a handful of drive-thru and...",
+      "highlighted_keywords": [
+        "The Garden Exchange on Olive Street"
+      ],
+      "source": "facebook.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAXVBMVEVHcEwHZv8HaP8IZ/8IZ/8IZv8IaP8IZ/8HZv8Haf8IZ/8IaP8IZ/8AXv8AV/8AYv+SqP/P1//m6//e5f9wlP////+tvP9jiv82c/8IZ/8Iaf+fsf////////8AW/+wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL///////7/////////wRiFwenBhp/Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe/9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ+kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13/3eJk4G+XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ/BzUO2KceIw7MIqJBHyIZk/WwKSv6KcD/frlsqt/P5joBELJ+3iNZD8YDC/82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp/FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII=",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": null,
+      "rank": 3,
+      "page_rank": 3,
+      "link_token": "sbl1.MTc5NjE1Mjk5OHx8Q0FFU2dBRUJ4Q0pGMV9acDRPR2doSk45LVFpQXdwdFh5WHlWNTR1RlJHVGVJWllOQmM4c09OWllrdkFGUlBjaF9IMThrTmtmT1BYX0VzeGVqamszSjB5TEN5UXQtQ2xKTktnU1g1ZmRGM1NrZHhYcEh2QjA4MFBzRTdlX3VWdXJCeXR5YTk5TVpRSElDem5jVjZ4YnlTX0lyTlFVTmY1THNDd1hmZTVfTE85eUMyek9FQXxDQUVTaWdFQnhDSkYxN3FfblBRUDhDMHMwbzdfQTZjUUtYTDhpMzgtMS1xMGJTZFZjaEROQW9nNnNfenZwd2dOMVVpQ0p1b213RXNMdzM3cTdROFhFVjF2NzBtbzViWjVFNXlDS1I5cjMyWlBoSTlmUU1PR2JTNkRrNFBSeTV4ZGhnOVVhUWpIN1U2Q2lkUC1INXo1YWZwNTZRczNQV0luTTU0UXhuUi1mSHB2VzBER0p4NVlQdTczSWhEUHJQc3wxNzk2MTUzMDE0MHw.BBesBaH5fj9unQOBMaHlRg",
+      "retry_after_seconds": 15
+    },
+    {
+      "position": 4,
+      "title": "THE BEST 10 COFFEE & TEA NEAR GREENSBORO, MD ...",
+      "link": "https://www.google.com/goto?url=CAESgwEBxCJF13wL30oClyA6GqgSuPwNgZc6hiVAzqhniz_-5lcjqi67ha91_loSEaoH8tBXR-JghXlsmPJkWPPGGPP6EuwmNjVVcWd8l9vfGpjo-ABv1oCwIp1wlb7x3yEGoULzkUUUS6lo4KZGk91lL4MdyPyB0NEeRLSOjOaG__S6Hn_hpA&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "displayed_link": "https://www.yelp.com › Food › Coffee & Tea",
+      "snippet": "Best Coffee & Tea in Greensboro, MD - Last Updated November 2026 - Night Kitchen Coffee, Amity Coffee Roasters, Cobblestone Cafe, Shore Gourmet, ...",
+      "highlighted_keywords": [
+        "Night Kitchen Coffee"
+      ],
+      "source": "yelp.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAflBMVEX0DRX0AAr0AAD0BhD3U1j5ioz5lZf2R0z8xcb+6uv+9fX/+Pn93N31GiH6pKb////4fX/0AAX1LzX8wML4hIb0ERn1KTD+5eX5kJP3XmL4bnH+8PH91db3PkX1HSb7t7r3T1X9ztD3Zmn6qKv4anD1NTz5dnr7r7H3Wl77tLUFH9U+AAAA4UlEQVR4AbTRRWKAMBAFUPKRUmxwd+f+Fyyzwpf9m8iLR/r/CEB8EGRF1X7eVSj6r2FaeEXboT3mO8I1dzS8V5T9gBFcfSpCgxjlKH6qHOtECWQ71bPbzkKWkBdUwtZMSq6Iqga8hgKofK78rKKlomkRdUrPRuoZoXKXoSIKyCiG8bIsNOKUtZjGGLhtORtJGThZL7tDXt/fN3KzCXCKaaFiWXFTeAKuQUpfECXb44XRWkSTvdAe7/FADRH5/BL0mLn3MgrPoUXI95nTUpgm9i+J2W4RUqbN7z/G8QDpb/QAAKRZDoQhpaGVAAAAAElFTkSuQmCC",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": null,
+      "rank": 4,
+      "page_rank": 4,
+      "link_token": "sbl1.MTc5NjE1Mjk5OHx8Q0FFU2d3RUJ4Q0pGMTN3TDMwb0NseUE2R3FnU3VQd05nWmM2aGlWQXpxaG5pel8tNWxjanFpNjdoYTkxX2xvU0Vhb0g4dEJYUi1KZ2hYbHNtUEprV1BQR0dQUDZFdXdtTmpWVmNXZDhsOXZmR3Bqby1BQnYxb0N3SXAxd2xiN3gzeUVHb1VMemtVVVVTNmxvNEtaR2s5MWxMNE1keVB5QjBORWVSTFNPak9hR19fUzZIbl9ocEF8Q0FFU2pnRUJ4Q0pGMTd6bzFhMjA4NjdhNGVCVFFtTGtJaW8tY3pDdzFOTkd4eWhyLS01eHQyWGJTaWd5SThwbjR2Nl9NLW00TTAybVNqR3FRNk1lV1BMbGJscmlFaHdGSTRWb3NFZEYxd3hJMTA4NWR5U1dYUE1aV0Y0ZGNKOW1wQTBOZ2NMdXRnU3lTOWQzS2Y1OGQ2MGRHMjRpaE9qT2k3c0FrT0NXd202cjc5YVA3dEV0N3FEU1ZCdjlvZGxaeVdsNXwxNzk2MTUzMDIyMnw.IYDE_i4eqCRAaU_fKI06PQ",
+      "retry_after_seconds": 24
+    },
+    {
+      "position": 5,
+      "title": "The 41 best coffee shops and best cafes in Greensboro",
+      "link": "https://www.google.com/goto?url=CAES-gEBxCJF11sikH7qHVY_hIjSklF_zPAhXfziC4xgL6RYbQRqwmWZpifBkKzFEtAziQOeU-hlsHLZnTkPGRzvgILyNVpEuKUf_3CicOEVEf4JW51gwgXkK9jLZbuYGIKUaWbtKlHdd94TgPKvKftMxbwy9ggzBOBppZxy2vDkPltsq4PUHt3Z8KUeOeZRiw5m13toTz--ZKEeDgcHAIAl05If5Dc_ql_khgQ8XgLvutHDCx6U4e4E7H2MPCIiqas8ho3QEGjoCK8BCIz8VIfle_KE9s7qxxznlFc_NjsY2w-EB3G07XWZrd6oT7BJe97-zUTH69DsO9YzW6Eb&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "displayed_link": "https://wanderlog.com › list › geoCategory › 戈尔兹伯...",
+      "snippet": "We've collected the most-often-mentioned 41 places from other articles, including favorites like A Special Blend, Coffeeology, and Green Joe's Coffee ...",
+      "highlighted_keywords": [
+        "A Special Blend"
+      ],
+      "source": "wanderlog.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAKlBMVEVHcEz6WkH2WED6WkH4WkD5WkD5WkD4WUD5WkD6WkH5WkD4WkD5WkH4WUBdpYkOAAAADXRSTlMAjQ5CKMhx9LZb1uWmmVwrlQAAAOhJREFUKJGFUtkSwyAIxAOv6P//bjkE7Uym5SFCVlkWAPhrsZeSLEil9OhQxiXWOQjqY1asr20Ux8cCvZrYG7OtQIFgbcrBPHTUnUNyBmGq5AEU+jq9YZSf3ALIH3D2aj49QqhSiGedLoEv3lmDZ9W8XF96A0nEA5NKfwMnUyTT+w12FTromPkbzJM7uJlfTeqM4w0apuEFxavq1TJE5YyQ2zr6pl30gvC0yvvgoHRAzdt7pJwJoP177EE4FZXNz8qFK61rjjz20aqKqI2V+VyZYqvDa9l8ePoz2Gbi2VuBu211ulf6h30AmEAQAxq1E7wAAAAASUVORK5CYII=",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": null,
+      "rank": 5,
+      "page_rank": 5,
+      "link_token": "sbl1.MTc5NjE1Mjk5OHx8Q0FFUy1nRUJ4Q0pGMTFzaWtIN3FIVllfaElqU2tsRl96UEFoWGZ6aUM0eGdMNlJZYlFScXdtV1pwaWZCa0t6RkV0QXppUU9lVS1obHNITFpuVGtQR1J6dmdJTHlOVnBFdUtVZl8zQ2ljT0VWRWY0Slc1MWd3Z1hrSzlqTFpidVlHSUtVYVdidEtsSGRkOTRUZ1BLdktmdE14Ynd5OWdnekJPQnBwWnh5MnZEa1BsdHNxNFBVSHQzWjhLVWVPZVpSaXc1bTEzdG9Uei0tWktFZURnY0hBSUFsMDVJZjVEY19xbF9raGdROFhnTHZ1dEhEQ3g2VTRlNEU3SDJNUENJaXFhczhobzNRRUdqb0NLOEJDSXo4VklmbGVfS0U5czdxeHh6bmxGY19OanNZMnctRUIzRzA3WFdacmQ2b1Q3QkplOTctelVUSDY5RHNPOVl6VzZFYnx8fA.u3c9Z74LszYHYWWIFQrdeQ",
+      "retry_after_seconds": 0
+    },
+    {
+      "position": 6,
+      "title": "TOP 10 BEST Cafes in Pueblo, CO - (2026 Guide)",
+      "link": "https://www.google.com/goto?url=CAESfQHEIkXXQsoAkbVMLNUlvAz2sCuWgjbci8P1R3LUEt8aLAYCqaqrBWOJJ7abTttL8VlM7xpzVk8I4Cctpbkd5Tz5JtThy49DwHgjtg5l6rmvzJfZT0XPFGi1IGTopokutblzKL5_vQUOwvg8DLdLCiYKA3O2L2-8Fou_IAdr&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "displayed_link": "https://www.yelp.com › Restaurants",
+      "snippet": "1. Grounded Cafe · 2. The Sacred Bean · 3. 3Birds Coffee · 4. Solar Roast Coffee · 5. Southwest Deli and Cafe · 6. Love Mug Coffee Shop · 7. Mane Brew Coffee · 8.",
+      "highlighted_keywords": [
+        "1. Grounded Cafe"
+      ],
+      "source": "yelp.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAflBMVEX0DRX0AAr0AAD0BhD3U1j5ioz5lZf2R0z8xcb+6uv+9fX/+Pn93N31GiH6pKb////4fX/0AAX1LzX8wML4hIb0ERn1KTD+5eX5kJP3XmL4bnH+8PH91db3PkX1HSb7t7r3T1X9ztD3Zmn6qKv4anD1NTz5dnr7r7H3Wl77tLUFH9U+AAAA4UlEQVR4AbTRRWKAMBAFUPKRUmxwd+f+Fyyzwpf9m8iLR/r/CEB8EGRF1X7eVSj6r2FaeEXboT3mO8I1dzS8V5T9gBFcfSpCgxjlKH6qHOtECWQ71bPbzkKWkBdUwtZMSq6Iqga8hgKofK78rKKlomkRdUrPRuoZoXKXoSIKyCiG8bIsNOKUtZjGGLhtORtJGThZL7tDXt/fN3KzCXCKaaFiWXFTeAKuQUpfECXb44XRWkSTvdAe7/FADRH5/BL0mLn3MgrPoUXI95nTUpgm9i+J2W4RUqbN7z/G8QDpb/QAAKRZDoQhpaGVAAAAAElFTkSuQmCC",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": "https://www.google.com/goto?url=CAES_gIBxCJF1_toL9t60a5fZLUe_9U_wi-c95ZS5UKv1cIribj70DuSU4gRR6DqarFsrwWUM-OM8Z0e_f7lbJLjV9c3pfX67zLX7l5Odeo2sd_FkSQz3hdHVFy_nxFHiD7V4-8QTtnd6DHu6RJrcBk7UDGTy3Ac-3KNQzHwoNIJSx8yNyyZ77XrKiqgjD_l15dYqdZKRyN5iJ3vzwfZ0UMtunlreQ5_ulP5m9QbugpkzD-o67NVloc1DDMAJ-BeK8jy9yjc06AccMTIHTjdK3CrCMH2jMRRINa8SFQN83Ion5uSafaa_1W7X4za8zhZH2x6yTz1G97Tj5721ymSmanDQ88t_oMey7kE9kWWhiXdM0CVNq8roAa-sJ0-3cUoooHE8kz9lcSG9dI4LdWcGzKqTPiKk6tAj7FKaJrycpM5RQBgtfIdy_i63KK_FSb4754ErMPoqvhIvW_BrnS_HepJz4uQCsPFjLUb7F5D2dqAA-YucA-99Zqt81pzqHJiKVEM&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "rank": 6,
+      "page_rank": 6,
+      "link_token": "sbl1.MTc5NjE1Mjk5OHx8Q0FFU2ZRSEVJa1hYUXNvQWtiVk1MTlVsdkF6MnNDdVdnamJjaThQMVIzTFVFdDhhTEFZQ3FhcXJCV09KSjdhYlR0dEw4VmxNN3hwelZrOEk0Q2N0cGJrZDVUejVKdFRoeTQ5RHdIZ2p0ZzVsNnJtdnpKZlpUMFhQRkdpMUlHVG9wb2t1dGJsektMNV92UVVPd3ZnOERMZExDaVlLQTNPMkwyLThGb3VfSUFkcnx8fA.9a4uwNASTaW6yprIn1DqFQ",
+      "retry_after_seconds": 0
+    },
+    {
+      "position": 7,
+      "title": "Top Coffee Shops in Lafayette for Delicious Drinks and ...",
+      "link": "https://www.google.com/goto?url=CAESggEBxCJF1ytPgFgfgGtZgcMDeaObfnZyDZjGSbYoJISfqP2-dAtscxi6wC7Bvn7HKdOMe4hxzR3dCgOaZQOJwDHqwUWS4lIn1JgMP1SPfTNpQn5q-E4Z98QtilICVYzIaT3tFMosNiB9gy0Y6XNb5jUsPBs8Pn3gmmf09t1yhMjAWODb&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "displayed_link": "https://melindagilmore.com › Blog",
+      "snippet": "From charming hideaways to bustling cafés, Lafayette offers a variety of coffee shops that cater to every taste. Here's a guide to some of the best places in ...",
+      "highlighted_keywords": [
+        "Lafayette offers a variety of coffee shops"
+      ],
+      "source": "melindagilmore.com",
+      "favicon": "data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": "https://www.google.com/goto?url=CAES3gEBxCJF1_KsmzSawtiBBaY5-pfdflctW26UVyqBmWkUinDSR4w-NTddJW9yXo3fefRKkRWgyERJyiOxPjHyFCXBtb74ohVShk7lg4r-h1K0br4oVMr7KO6KRSyIYujNvuJljKdnlyEev6R5CsbvAwbpH_cXHVPsvdYd0MdIbac-CMsWD6QV88tRFqT9nBharP2oP3MGRd1yIrQa6OJ8iraUQeq_ckL-ujY5jp_9ammgDM1IbZYll6XXdJQQozb7Bf0hLn3x2eDnIdO0BuC0KhtLYMRDQT6q2v0TJ6HVkv4&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "rank": 7,
+      "page_rank": 7,
+      "link_token": "sbl1.MTc5NjE1Mjk5OHx8Q0FFU2dnRUJ4Q0pGMXl0UGdGZ2ZnR3RaZ2NNRGVhT2Jmblp5RFpqR1NiWW9KSVNmcVAyLWRBdHNjeGk2d0M3QnZuN0hLZE9NZTRoeHpSM2RDZ09hWlFPSndESHF3VVdTNGxJbjFKZ01QMVNQZlROcFFuNXEtRTRaOThRdGlsSUNWWXpJYVQzdEZNb3NOaUI5Z3kwWTZYTmI1alVzUEJzOFBuM2dtbWYwOXQxeWhNakFXT0RifHx8.0mloOAf9uTra-ZZJz2XR7Q",
+      "retry_after_seconds": 0
+    },
+    {
+      "position": 8,
+      "title": "Best Coffee in Lafayette CO and Lafayette LA",
+      "link": "https://www.google.com/goto?url=CAESdwHEIkXXy55LBCSZ5K7Va-yiVrifUuGSDNXMyn35G56qha9tPnhw9iSjcHN2LgCa5e1GopSp0MtnpIXuy0SCa6JY38iZ2bBYtMiyD3W607MjCPNiPuuLeWmFBCEGb7Nu6zdDYJWtepxQkXBOqKolC5aMlybW4tGe&gsessionid=-AiO3XZb7OiDfQ_kTEEUdJQzEpyR6iw7hIhj07zz8KK4c5EVfva8ng",
+      "displayed_link": "https://www.facebook.com › fb-answers › coffee-in-laf...",
+      "snippet": "For Lafayette CO, locals recommend MECO Coffee Collective and Girls Love Roast for fresh pastries and iced coffee, while Lafayette LA has favorites like...",
+      "highlighted_keywords": [
+        "MECO Coffee Collective"
+      ],
+      "source": "facebook.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAXVBMVEVHcEwHZv8HaP8IZ/8IZ/8IZv8IaP8IZ/8HZv8Haf8IZ/8IaP8IZ/8AXv8AV/8AYv+SqP/P1//m6//e5f9wlP////+tvP9jiv82c/8IZ/8Iaf+fsf////////8AW/+wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL///////7/////////wRiFwenBhp/Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe/9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ+kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13/3eJk4G+XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ/BzUO2KceIw7MIqJBHyIZk/WwKSv6KcD/frlsqt/P5joBELJ+3iNZD8YDC/82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp/FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII=",
+      "sitelinks": [],
+      "inline_sitelinks": [],
+      "date": null,
+      "rich_snippet": null,
+      "read_more_link": null,
+      "rank": 8,
+      "page_rank": 8,
+      "link_token": "sbl1.MTc5NjE1Mjk5OHx8Q0FFU2R3SEVJa1hYeTU1TEJDU1o1SzdWYS15aVZyaWZVdUdTRE5YTXluMzVHNTZxaGE5dFBuaHc5aVNqY0hOMkxnQ2E1ZTFHb3BTcDBNdG5wSVh1eTBTQ2E2SlkzOGlaMmJCWXRNaXlEM1c2MDdNakNQTmlQdXVMZVdtRkJDRUdiN051NnpkRFlKV3RlcHhRa1hCT3FLb2xDNWFNbHliVzR0R2V8fHw.Y4d70XfLSvUZl9F19AbTZA",
+      "retry_after_seconds": 0
+    }
+  ],
+  "ads": [],
+  "knowledge_graph": null,
+  "local_results": [
+    {
+      "rank": 1,
+      "position": 1,
+      "title": "Black Fox Coffee",
+      "place_id": "4198181583016835484",
+      "place_id_search": "https://maps.google.com/?cid=4198181583016835484",
+      "data_id": "0x8644b56516bc162b:0x3a42efe8264e399c",
+      "rating": 4.6,
+      "reviews": 88,
+      "price": "$1–20",
+      "description": "Incredible coffee , cool space to hang out & helpful and kind staff!",
+      "address": "323 W 6th St",
+      "phone": null,
+      "website": null,
+      "type": "Coffee shop",
+      "thumbnail": null,
+      "hours": null,
+      "open_state": null,
+      "service_options": [],
+      "sponsored": false,
+      "gps_coordinates": null
+    },
+    {
+      "rank": 2,
+      "position": 2,
+      "title": "Houndstooth Coffee",
+      "place_id": "11265938073076301333",
+      "place_id_search": "https://maps.google.com/?cid=11265938073076301333",
+      "data_id": "0x8644b50847967b9f:0x9c58a6fceb42fe15",
+      "rating": 4.5,
+      "reviews": 1200,
+      "price": "$1–10",
+      "description": "Excellent coffee , offer singe source and blends, the options always rotate",
+      "address": "401 Congress Ave #100c",
+      "phone": null,
+      "website": null,
+      "type": "Coffee shop",
+      "thumbnail": null,
+      "hours": null,
+      "open_state": null,
+      "service_options": [],
+      "sponsored": false,
+      "gps_coordinates": null
+    },
+    {
+      "rank": 3,
+      "position": 3,
+      "title": "Trippy Buck Coffee",
+      "place_id": "581431293581611026",
+      "place_id_search": "https://maps.google.com/?cid=581431293581611026",
+      "data_id": "0x8644b542fa253e6f:0x811a8ae533a5012",
+      "rating": 4.9,
+      "reviews": 48,
+      "price": "$1–10",
+      "description": "Some of the best coffee in Austin with the best staff and great prices.",
+      "address": "720 Brazos St",
+      "phone": null,
+      "website": null,
+      "type": "Coffee shop",
+      "thumbnail": null,
+      "hours": null,
+      "open_state": null,
+      "service_options": [],
+      "sponsored": false,
+      "gps_coordinates": null
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the most popular coffee shop brand?",
+      "type": "ai_overview",
+      "rank": 1,
+      "title": null,
+      "link": null,
+      "snippet": null,
+      "displayed_link": null,
+      "source_logo": null,
+      "text_blocks": null,
+      "references": null
+    },
+    {
+      "question": "What is a flat white coffee?",
+      "type": "ai_overview",
+      "rank": 2,
+      "title": null,
+      "link": null,
+      "snippet": null,
+      "displayed_link": null,
+      "source_logo": null,
+      "text_blocks": null,
+      "references": null
+    },
+    {
+      "question": "Do you say coffee shop or café?",
+      "type": "ai_overview",
+      "rank": 3,
+      "title": null,
+      "link": null,
+      "snippet": null,
+      "displayed_link": null,
+      "source_logo": null,
+      "text_blocks": null,
+      "references": null
+    },
+    {
+      "question": "What is considered the most beautiful café in the world?",
+      "type": "ai_overview",
+      "rank": 4,
+      "title": null,
+      "link": null,
+      "snippet": null,
+      "displayed_link": null,
+      "source_logo": null,
+      "text_blocks": null,
+      "references": null
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "coffee shops near round rock, tx",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=coffee+shops+near+round+rock,+tx&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhsEAE"
+    },
+    {
+      "query": "Coffee shops near me",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Coffee+shops+near+me&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhvEAE"
+    },
+    {
+      "query": "Coffee shops Austin",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Coffee+shops+Austin&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhuEAE"
+    },
+    {
+      "query": "Best coffee shops",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Best+coffee+shops&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhtEAE"
+    },
+    {
+      "query": "Coffee shops Downtown Austin",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Coffee+shops+Downtown+Austin&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhpEAE"
+    },
+    {
+      "query": "Merit coffee",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Merit+coffee&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhoEAE"
+    },
+    {
+      "query": "Best coffee shops in Austin for working",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Best+coffee+shops+in+Austin+for+working&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhrEAE"
+    },
+    {
+      "query": "Epoch coffee",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Epoch+coffee&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhqEAE"
+    }
+  ],
+  "people_also_search_for": [
+    {
+      "name": "coffee shops near round rock, tx",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=coffee+shops+near+round+rock,+tx&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhsEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Coffee shops near me",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Coffee+shops+near+me&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhvEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Coffee shops Austin",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Coffee+shops+Austin&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhuEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Best coffee shops",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Best+coffee+shops&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhtEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Coffee shops Downtown Austin",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Coffee+shops+Downtown+Austin&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhpEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Merit coffee",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Merit+coffee&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhoEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Best coffee shops in Austin for working",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Best+coffee+shops+in+Austin+for+working&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhrEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Epoch coffee",
+      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&q=Epoch+coffee&sa=X&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ1QJ6BAhqEAE",
+      "thumbnail": null
+    }
+  ],
+  "news_results": [],
+  "inline_videos": [],
+  "shopping_results": [],
+  "perspectives": [],
+  "discussions_and_forums": [],
+  "short_videos": [],
+  "things_to_know": [],
+  "pagination": {
+    "current": "1",
+    "next": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=10&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8NMDegQIYhAW",
+    "total_results": null,
+    "total_pages": null,
+    "page_no": {
+      "2": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=10&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAE",
+      "3": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=20&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAG",
+      "4": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=30&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAI",
+      "5": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=40&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAK",
+      "6": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=50&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAM",
+      "7": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=60&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAO",
+      "8": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=70&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAQ",
+      "9": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=80&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAS",
+      "10": "https://www.google.com/search?q=coffee+shops&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDjAcSKkEfjI-3q6ssO2TiPsCPUBHA:1796152996158&ei=pB4Pa9ORCd-tseMPhOmzmQo&start=90&sa=N&sstk=AYl2yk9Rczwgfq3zI47bfZ79BaLhpjkeQy8sJUnbA3rltf7KmeAArOPWNbaPkAnP3E_9Ctv_iDdtPPYxNoYEb1KRJ2J-XFQRox6y_g&ved=2ahUKEwjT87Cq97KYAxXfVmwGHYT0LKMQ8tMDegQIYhAU"
+    }
+  }
+}
