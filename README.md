@@ -446,8 +446,12 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 ## Related scrapers
 
-- [Google Maps Scraper API](https://github.com/scrape-badger/google-maps-scraper): Places, business details, reviews, photos and posts
 - [Google AI Mode Scraper API](https://github.com/scrape-badger/google-ai-mode-scraper): Google AI Mode answers and AI Overviews with their cited sources
+- [Google Maps Scraper API](https://github.com/scrape-badger/google-maps-scraper): Places, business details, reviews, photos and posts
+- [Google News Scraper API](https://github.com/scrape-badger/google-news-scraper): News articles by keyword, topic feeds and top stories
+- [Google Autocomplete API](https://github.com/scrape-badger/google-autocomplete-api): Google search suggestions for any country and language
+- [Bing Search API](https://github.com/scrape-badger/bing-search-api): Web results, ads, images, videos, news and autocomplete
+- [Google Scraper API](https://github.com/scrape-badger/google-scraper-api): Every Google product we cover, with one example repo per product
 
 ## Learn more
 
