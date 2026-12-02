@@ -177,7 +177,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (40 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (36 KB)
 
 ### Search Google from a city
 
@@ -216,7 +216,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-local.mjs) · [cURL](examples/curl/search-local.sh) · [Output sample](output-samples/search-local.json) (32 KB)
+[Node.js](examples/nodejs/search-local.mjs) · [cURL](examples/curl/search-local.sh) · [Output sample](output-samples/search-local.json) (28 KB)
 
 ### Search Google (Light, organic results only)
 
@@ -270,26 +270,26 @@ A real response from `GET /v1/google/search`, trimmed to the first items of each
 {
   "search_information": {
     "query_displayed": "tesla model y",
-    "total_results": 122,
-    "time_taken": 0.51,
+    "total_results": 106,
+    "time_taken": 0.42,
     "organic_results_state": "Results for exact spelling",
     "url": "https://www.google.com/search?q=tesla+model+y&gl=us&hl=en&num=10&oq=tesla+model+y&sourceid=chrome&ie=UTF-8"
   },
   "organic_results": [
     {
       "position": 1,
-      "title": "Model Y – Electric Midsize SUV",
-      "link": "https://www.tesla.com/modely",
-      "displayed_link": "https://www.tesla.com › modely",
-      "snippet": "Learn about Model Y, a midsize electric SUV with award-winning safety, convenient technology features and seating for up to five.",
+      "title": "QOTD: Do You Dig the New Tesla Model Y?",
+      "link": "https://www.thetruthaboutcars.com/cars/question-of-the-day/qotd-do-you-dig-the-new-tesla-model-y-44511289",
+      "displayed_link": "https://www.thetruthaboutcars.com › question-of-the-day",
+      "snippet": "We've now seen the next Tesla Model Y. this one is pretty straightforward. Its $42,000 AWD Model Y After Nine Months",
       "highlighted_keywords": [
-        "Model Y"
+        "Its $42,000 AWD Model Y"
       ],
-      "source": "tesla.com",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAMFBMVEVHcEzJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAAAesVzGAAAAD3RSTlMAUN8sD8ly765CupmHHGCAdNj/AAAAx0lEQVQokXWR0RaEIAhEQVDU1P7/bxe0Ou…",
+      "source": "thetruthaboutcars.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAb1BMVEX////sysvEOD3FP0Pv0dLGQ0e/GiG9ABHLWFzMXGDBJy3qw8TovL7JUVbhp6jfoKLdmpzKVFjAIynenqDAIii/Fx+8AAC+ChW+ERrmtbby2tu+CBTRb3LVgILITVHnuLq9AArZjY/25OT89f…",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": null,
+      "date": "Jan 13, 2025",
       "rich_snippet": null,
       "read_more_link": null,
       "rank": 1,
@@ -300,7 +300,7 @@ A real response from `GET /v1/google/search`, trimmed to the first items of each
   ],
   "related_questions": [
     {
-      "question": "Why is Model Y so cheap?",
+      "question": "How does the Model Y handle in snow?",
       "type": "ai_overview",
       "rank": 1,
       "title": null,

@@ -20,7 +20,7 @@
   },
   "search_metadata": {
     "fetch_source": "eligible_pool",
-    "session_fingerprint": "8cc17bf4b684b8c16e87",
+    "session_fingerprint": "4697de9713906a9ff709",
     "observed_location": null,
     "observed_exit_country": null,
     "requested_device": "desktop",
@@ -29,8 +29,8 @@
   },
   "search_information": {
     "query_displayed": "tesla model y",
-    "total_results": 122,
-    "time_taken": 0.51,
+    "total_results": 106,
+    "time_taken": 0.42,
     "organic_results_state": "Results for exact spelling",
     "url": "https://www.google.com/search?q=tesla+model+y&gl=us&hl=en&num=10&oq=tesla+model+y&sourceid=chrome&ie=UTF-8"
   },
@@ -38,21 +38,28 @@
     "text_blocks": [
       {
         "type": "paragraph",
-        "snippet": "The Tesla Model Y is an all-electric compact crossover SUV (with a longer Model Y L three-row variant) starting around $39,990 MSRP for the base rear-wheel-drive model. It offers roughly 260 to 357 miles of EPA-estimated range depending on trim and battery configuration, seats 5 (or up to 6 in the Model Y L), and features Tesla's central touchscreen interface and Supercharger network access.",
+        "snippet": "The Tesla Model Y is an all-electric compact crossover SUV with an MSRP ranging from $39,990 to $57,990 (with longer six-seat Model Y L variants priced higher around $61,990+) and an estimated range of 294 to 357 miles depending on the trim.",
         "snippet_links": [],
         "list_items": [],
         "video": null,
         "video_links": [],
         "reference_indexes": [
           0,
-          1,
-          2,
-          3
+          1
         ]
       },
       {
         "type": "heading",
-        "snippet": "Pricing & Trims",
+        "snippet": "Trims, Pricing & Range",
+        "snippet_links": [],
+        "list_items": [],
+        "video": null,
+        "video_links": [],
+        "reference_indexes": []
+      },
+      {
+        "type": "paragraph",
+        "snippet": "According to U.S. News, key 2026 Model Y configurations include:",
         "snippet_links": [],
         "list_items": [],
         "video": null,
@@ -65,40 +72,36 @@
         "snippet_links": [],
         "list_items": [
           {
-            "title": "Standard / Base RWD",
-            "snippet": "Around $39,990 MSRP, with December 2026 lease offers starting around $499/month for 36 months with $4,195 due at delivery (per Autoblog's December lease coverage)",
+            "title": "RWD",
+            "snippet": "$39,990 MSRP, Rear-Wheel Drive, 321 miles of range",
             "snippet_links": [],
-            "reference_indexes": [
-              2,
-              3,
-              4
-            ]
+            "reference_indexes": []
           },
           {
-            "title": "AWD / Premium trims",
-            "snippet": "Pricing spans roughly $41,990 for AWD up to around $59,990 for Long Range Launch Series AWD, with lease options around $549–$649/month depending on RWD/AWD and configuration",
+            "title": "AWD",
+            "snippet": "$41,990 MSRP, All-Wheel Drive, 294 miles of range",
             "snippet_links": [],
-            "reference_indexes": [
-              2,
-              4
-            ]
+            "reference_indexes": []
+          },
+          {
+            "title": "Premium RWD",
+            "snippet": "$45,990 MSRP, Rear-Wheel Drive, 357 miles of range",
+            "snippet_links": [],
+            "reference_indexes": []
+          },
+          {
+            "title": "Premium AWD",
+            "snippet": "$49,990 MSRP, All-Wheel Drive, 327 miles of range",
+            "snippet_links": [],
+            "reference_indexes": []
           },
           {
             "title": "Performance AWD",
-            "snippet": "Starts around $57,990 MSRP (with December 2026 lease offers listed at $749/month for 36 months)",
+            "snippet": "$57,990 MSRP, All-Wheel Drive, 306 miles of range, 0–60 mph in about 3.3 seconds, and roughly 460 horsepower",
             "snippet_links": [],
             "reference_indexes": [
-              2,
-              4
-            ]
-          },
-          {
-            "title": "Model Y L (Long-Wheelbase)",
-            "snippet": "Stretches about 7 inches longer than the standard Model Y and starts around $63,000+ in launch configurations",
-            "snippet_links": [],
-            "reference_indexes": [
-              5,
-              6
+              0,
+              2
             ]
           }
         ],
@@ -108,7 +111,7 @@
       },
       {
         "type": "heading",
-        "snippet": "Range, Space & Tech",
+        "snippet": "Seating, Space & Technology",
         "snippet_links": [],
         "list_items": [],
         "video": null,
@@ -121,35 +124,21 @@
         "snippet_links": [],
         "list_items": [
           {
-            "title": "Range & Charging",
-            "snippet": "EPA estimates range from 260 miles up to 321–357 miles depending on trim and wheel/battery setup, with access to Tesla's Supercharger network and ~10-hour charging on a 240V home circuit. For full specs and owner/expert ratings, see Edmunds' Tesla Model Y overview and the Tesla Model Y Wikipedia entry",
-            "snippet_links": [],
-            "reference_indexes": [
-              1,
-              3,
-              2,
-              7
-            ]
-          },
-          {
             "title": "Seating & Cargo",
-            "snippet": "Standard models seat 5 with about 29.5 cu. ft. behind the rear seats (up to 76 cu. ft. folded) plus a front trunk (\"frunk\"); the Model Y L uses a 2x2x2 layout for up to 6 passengers and expands cargo capacity up to 90 cu. ft",
+            "snippet": "Standard Model Y configurations offer crossover cabin space with underfloor storage. A stretched Model Y L variant adds a third row with a six-seat (2+2+2) layout, second-row captain's chairs, and power-folding/reclining rear seats",
             "snippet_links": [],
             "reference_indexes": [
               3,
-              2,
-              0,
-              5
+              1
             ]
           },
           {
-            "title": "Cabin & Technology",
-            "snippet": "Refreshed models feature a large central display (15.4\" to 16\" depending on trim/update), acoustic glass, rear passenger screen options, and camera-based driver-assistance features—though critics note screen-heavy controls, a firm ride on standard/sport setups, and no native Apple CarPlay or Android Auto",
+            "title": "Cabin Tech & Driver Assistance",
+            "snippet": "Features a large central touchscreen (16-inch display on recent models) for vehicle settings, media, climate, and cameras, alongside smartphone key access and Full Self-Driving (FSD) capabilities",
             "snippet_links": [],
             "reference_indexes": [
-              7,
-              2,
-              8
+              3,
+              4
             ]
           }
         ],
@@ -159,7 +148,7 @@
       },
       {
         "type": "paragraph",
-        "snippet": "To help narrow down what fits best, let me know:",
+        "snippet": "Explore how electric powertrains and trim choices shape Model Y driving performance:",
         "snippet_links": [],
         "list_items": [],
         "video": null,
@@ -167,29 +156,10 @@
         "reference_indexes": []
       },
       {
-        "type": "list",
-        "snippet": null,
+        "type": "paragraph",
+        "snippet": "Are you looking at the Model Y for daily commuting, family road trips, or performance driving, and do you prefer buying or leasing?",
         "snippet_links": [],
-        "list_items": [
-          {
-            "title": "How you plan to use it",
-            "snippet": "(daily commuting, road trips, or family hauling with extra seats)",
-            "snippet_links": [],
-            "reference_indexes": []
-          },
-          {
-            "title": "Your target budget",
-            "snippet": "(buying vs. leasing, and preferred price range)",
-            "snippet_links": [],
-            "reference_indexes": []
-          },
-          {
-            "title": "Must-have features",
-            "snippet": "(all-wheel drive, extra range, or quicker acceleration)",
-            "snippet_links": [],
-            "reference_indexes": []
-          }
-        ],
+        "list_items": [],
         "video": null,
         "video_links": [],
         "reference_indexes": []
@@ -198,75 +168,59 @@
     "references": [
       {
         "index": 0,
-        "title": "Tesla Model Y L vs Model Y Premium - What They Don't Tell You",
-        "link": "https://www.google.com/goto?url=CAESawHEIkXXjFg0PPRmOu1enf_p5njQm9ADmnW24Yzr_H8sisYSYlEWue8_XU2vyDvWl9eEFVE5XYMScSnfhWGd4OucSkSE4YkgB8KvfD5dNVVY21dKOkw4vzmUijz1EK961DXgEsg1IlHUvC1r",
-        "snippet": "Tesla Model Y L vs Model Y Premium - What They Don't Tell You and explain why this is actually going to drop in price hopefully fa...",
-        "source": "YouTube",
-        "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+        "title": "2026 Tesla Model Y Configurations & Trims | U.S. News",
+        "link": "https://www.google.com/goto?url=CAEScgHEIkXX3SAv3VH1_rSFPzHiGqUFtvvOxyqk0LQeauyY2jv-fozIfZZXohsCg00GDm_dxMPzIgmkk3BHEBr9ZLo8AfVMAtDwX-iu5hjyqXzV5BAGxqDHT8t2shTutbO2wvUjfmnOqaRa77zAZgfL6NE26A",
+        "snippet": "2026 Tesla Model Y: #11 of 30 in Luxury Electric SUVs; MSRP $39,990 to $57,990. Trims (all Automatic, Electric): RWD ($39,990 MSRP...",
+        "source": "U.S. News & World Report",
+        "logo": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://cars.usnews.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
       },
       {
         "index": 1,
-        "title": "Tesla Model Y - Wikipedia",
-        "link": "https://www.google.com/goto?url=CAESZgHEIkXXed9tOYwO14EFk5eZeYuFuAZGyk9LkTUB2eDO7FRbYdnTQmJG5Ik7OJv_ftWvbycn42v9zb2K2DfodPedhIzlkVq5y5gKJeQ_kXIigui0w5h9IAMVd2NawOHHoE8Ukhvklw",
-        "snippet": "# Tesla Model Y | Tesla Model Y | Tesla Model Y | | --- | --- | | 2026 Tesla Model Y | 2026 Tesla Model Y | | Overview | Overview ...",
-        "source": "Wikipedia",
-        "logo": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://en.wikipedia.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
-      },
-      {
-        "index": 2,
-        "title": "2026 Tesla Model Y Review: Prices, Specs, and Photos - The Car Connection",
-        "link": "https://www.google.com/goto?url=CAESbgHEIkXXkio8JM5mjEfNgoSED633WtRSH-ZkVCQPRRJDoUzpmK4qXoh8vO7lCEma51r6XwUSu3IeJas5FY0PbILmiZavlr9ZqjgJ1sYB0p5cXq_9h3Qm-aKWjEkIzqQqDgoH3lUCwbe6Yx4QJRRB",
-        "snippet": "2026 Tesla Model Y: MSRP $39,990 (RWD), $41,990 (AWD), $57,990 (Performance AWD), $59,990 (Long Range Launch Series AWD); one-peda...",
-        "source": "The Car Connection",
-        "logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.thecarconnection.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
-      },
-      {
-        "index": 3,
-        "title": "2026 Tesla Model Y Prices, Reviews, and Pictures | Edmunds",
-        "link": "https://www.google.com/goto?url=CAESYQHEIkXXzDuxczAwCXC1opUmj-odUNH9e3cEV07gBF4C_fOE9mNrcjLXe_a5BL82SW5lch-ZEAuFchGonf8O4NR0xwWK0OXi1rm1Xywm7cARalXzhOJ-xcCXb0U7PkyBilY",
-        "snippet": "2026 Tesla Model Y: Rank #3 in Small electric SUVs; Edmunds rating 8.4/10; owner rating 4.3/5 stars (34 reviews); MSRP $39,990-$61...",
-        "source": "Edmunds",
-        "logo": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.edmunds.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
-      },
-      {
-        "index": 4,
-        "title": "Tesla Drops Hot Model Y December Lease Offers—Performance Trim Gets Cheaper",
-        "link": "https://www.google.com/goto?url=CAEShQEBxCJF15NWY0MyBgBFle8Bf3gnVjSaAWsQ1aPZ0FBpbKaqJWC6GwLacIOtShWrUY_nHUCMJg_j5XpB90rSnYC0T01zWZoKWxmBRZgCGGRJHaVAC8QVURLkZh_6wC5KmjQWsJmi-jZheWgFJH9RH0VysUD81LqWxap93Dwtyh2aKUo_5LLf",
-        "snippet": "Looking at a Tesla Model Y but not ready to buy? December's lease lineup offers four configurations, different monthly payments, .",
-        "source": "Autoblog",
-        "logo": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.autoblog.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
-      },
-      {
-        "index": 5,
-        "title": "5 Things to Know About the Tesla Model Y L",
-        "link": "https://www.google.com/goto?url=CAESZgHEIkXXoqlcGROi6zwbTccx7fgstbRgBZq5qb4Xkzb0uQpc1c03XSSNVIN45jJCPEUZqN3nrCPQZqlIwWX-ud86u51HXpDzMiw46U2ihgVaNOxjeE6z6ATGlckr3KsxFOYOa7d4Jg",
-        "snippet": "5 Things to Know About the Tesla Model Y L this is the all-new Tesla Model Y L. and here are five things you need to know with the...",
+        "title": "The Tesla Model Y 6-Seater Secret That Changes Everything!",
+        "link": "https://www.google.com/goto?url=CAESZgHEIkXXvYgkZP7ivueFwNgCj14w6qQrA2V9Wy_c3u5tvMZZ31IctjLe1rIivTw1w3pbTXjE0CjEVavQsDr_h40r9xeJPrOGNoFLngsKGHxE72EbFGS8-iUtptrcw5OuqvL-LJJ6gw",
+        "snippet": "The Tesla Model Y 6-Seater Secret That Changes Everything! tesla finally built the car. American families begged for six seats thr...",
         "source": "YouTube",
         "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
       },
       {
-        "index": 6,
-        "title": "2027 Tesla Model YL Review: Longer 3-Row SUV With 325- ...",
-        "link": "https://www.google.com/goto?url=CAESyQEBxCJF1zhsL9q_TKlVNzTfMc-R58gca6-n9jaoRsmTQ5cWTI6AFlL1nHyIvqTIKqkI4ML1Mm4pA4Ka5odARwei5SRxQN7kMBq7EVFVw6eNN9dUkAVGC142Zh5yHLits8JjC75K5-AGO7cj08ZV5wCAMjfRsoIhsQL6qucZwUh4aL8pb9ObnL5KSSLcqewbiVwAxa9_L7gfVazV0zA_YEXO1z_IuzGSPwZy01YCjLnYTah_9mfuW3a6T8dLrlbcB84f2Ael5DOEuc0",
-        "snippet": "2027 Tesla Model YL Review: Longer 3-Row SUV With 325-Mile Range this is the 2027 Tesla Model Y L and the L stands for long boy. b...",
+        "index": 2,
+        "title": "Tesla's NEW Model Y Performance Is About to Surprise ...",
+        "link": "https://www.google.com/goto?url=CAESZgHEIkXXMQ2BI6hqy4H3yNdxseVfoKKyJwvqx2ZViNNudlLcTZrcBfGWrJIwj4xvQA7IPTJ1-druhZoKtDSJkgR353RURKCF-yCOi9EGsfES8hoaVcIM6AQCqD7S1SEfcLOMn8cIlg",
+        "snippet": "Tesla's NEW Model Y Performance Is About to Surprise Everyone! 460 horsepower 0 to 60 in 3.3 seconds in a family SUV that fits fiv...",
+        "source": "YouTube",
+        "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "Why Tesla Model Y Is the Best Tesla to Buy: FSD, Space & 0-60 ...",
+        "link": "https://www.google.com/goto?url=CAESygEBxCJF17h-sajEPc5Lexo_uX_vjkPZje9jYFq7N-brRba5Qr07KrLbbLg5wooqZMFwuxDC5CosR7T-pFv7pb3rW0ykkkm0xxVeHHyCUNzccB9aaN20Twh4bhleQqvYKM1QNkVYc8aVToPXYcdlsMOnomtJko12i28EIMJ74euyWCsGpAe-nCkZErznWV49AzQJ8hIYReuIF-OZEL65kIrphWDL-at7SUFhXNvQoOTHClfDeMHpBCB7tucmQ0AAqtJwKbs2e_2QI-Q3",
+        "snippet": "Why Tesla Model Y Is the Best Tesla to Buy: FSD, Space & 0-60 in 3.3s three reasons why the Tesla Model Y is the best Tesla to buy...",
         "source": "Facebook",
         "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
       },
       {
-        "index": 7,
-        "title": "Tesla Model Y - Consumer Reports",
-        "link": "https://www.google.com/goto?url=CAESbgHEIkXXMu-cWXtgkB-ic-egH8VjSL0MrGyIhDCqX2rKrdLJKfmGu7iwtbbVwUEtAaundcgyd1XnhcbRdtPJHMIdYGPqNCUmhR9kzIYWo-iquTsyCRKiVRYGWQPvpO--cSlvVKeeTkgtMcXToAQE",
-        "snippet": "The Model Y is an electric SUV based on the Model 3. It's quick, agile and doesn't consume a drop of gas. It also has the same ver...",
-        "source": "Consumer Reports",
-        "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.consumerreports.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+        "index": 4,
+        "title": "Tesla Model Y: Everything You Need to Know | Tom's Guide",
+        "link": "https://www.google.com/goto?url=CAESdQHEIkXXMmdBpczSiTIPL3nbJBj8gcYXeBLSc2zmnmzj36NuLmIWVhlryTBoTGo-ZlBBQLu2Wb94CiHvNYaMT5zdXgo9k799HCQHoa2W_fTnobb9mNEspkKJQRSHXVKw8O7yze__ll-QxlreqWS6cqFHW9QyNw",
+        "snippet": "# Self-driving features and tech This system will rely on a network of 12 ultrasonic sensors, each spread out across the vehicle f...",
+        "source": "Tom's Guide",
+        "logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.tomsguide.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
       },
       {
-        "index": 8,
-        "title": "New Tesla Model Y vs Old: 10 Major Changes Explained #shorts",
-        "link": "https://www.google.com/goto?url=CAESZQHEIkXXpJY2XPYGCoq9IOnz3yQ7Bnq9tYdHe1v7QCBdSFt4ibmF3Cly-GTimnwDnXRwdQhjpnSXLWGsUnICx-C6JFt7kczYx3ipE-psYyu6-IUC6ngfpWBjONBk0vP4UCCNWPGM",
-        "snippet": "New Tesla Model Y vs Old: 10 Major Changes Explained #shorts the brand new Tesla. design versus the old a lot of people ask \"What ...",
-        "source": "YouTube",
-        "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+        "index": 5,
+        "title": "Facebook · Tesla Flex",
+        "link": "https://www.google.com/goto?url=CAESyQEBxCJF10EHlmz6sXI2xGATr6ubR9wBRgMXOjkYqKhsLsuf3TZyzP6GPRCzHI7b5k9V2p3y5NyX13CjqJFJQm1JRTfgE025WfgmbQO8qjlE1QjiDgcxGTRkAbWI2GEy_oYmEt-JelsnkOJzVfPja4LUXojvNPx82JvJP6tTIFRloXTtOCxb9Ltjaw3hUqT_G8d_N01qVXQZhY4axwB3UhEdmMrQYU08MKX4GZ5Et6ML2JKISPinuiV1D4Q_7BeAhXnuPHxb7rbReWc",
+        "snippet": null,
+        "source": null,
+        "logo": null
+      },
+      {
+        "index": 6,
+        "title": "Tesla Model Y: The Ultimate American Electric SUV 1 month ago YouTube · News Explorer",
+        "link": "https://www.google.com/goto?url=CAESbAHEIkXXm-fFF_YhQRlU1Su3aONCQNxDPCPFYZp0rrHdnWRdROvJdpORK8X6pPvhnrlrNKb7uyWHwIJTtDeiaZmGUDZlIl1NtoINNN1GavgDCrWcpgO5RwgmZjftaVHnx8W2AIocQ-_DH361jA",
+        "snippet": "YouTube · News Explorer",
+        "source": "Tesla Model Y: The Ultimate American Electric SUV",
+        "logo": null
       }
     ],
     "page_token": null,
@@ -276,18 +230,18 @@
   "organic_results": [
     {
       "position": 1,
-      "title": "Model Y – Electric Midsize SUV",
-      "link": "https://www.tesla.com/modely",
-      "displayed_link": "https://www.tesla.com › modely",
-      "snippet": "Learn about Model Y, a midsize electric SUV with award-winning safety, convenient technology features and seating for up to five.",
+      "title": "QOTD: Do You Dig the New Tesla Model Y?",
+      "link": "https://www.thetruthaboutcars.com/cars/question-of-the-day/qotd-do-you-dig-the-new-tesla-model-y-44511289",
+      "displayed_link": "https://www.thetruthaboutcars.com › question-of-the-day",
+      "snippet": "We've now seen the next Tesla Model Y. this one is pretty straightforward. Its $42,000 AWD Model Y After Nine Months",
       "highlighted_keywords": [
-        "Model Y"
+        "Its $42,000 AWD Model Y"
       ],
-      "source": "tesla.com",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAMFBMVEVHcEzJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAAAesVzGAAAAD3RSTlMAUN8sD8ly765CupmHHGCAdNj/AAAAx0lEQVQokXWR0RaEIAhEQVDU1P7/bxe0Ou2uzEvCTRxHgCku6cgxqGI9UmF4hFnOH0kek1QrakKi9SsRptmLA/IprZRWdXM0pn2J1hGt+yj5HnYAtHtdEXVUeh2V8FU0G3TooEHMYfUCMw1d58ttQPtc06utiwz4UnsO3ug6b2xhX5C2cDkS3kKIM5c9szs9N/jTjCM5kAwWB3Z7ue5ACBaeB6tvdga4D8+Evtlpdx+eicU3q3aDzyD7ZjVA36za3b/0Uv/28wEmtAuZGpjlaQAAAABJRU5ErkJggg==",
+      "source": "thetruthaboutcars.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAb1BMVEX////sysvEOD3FP0Pv0dLGQ0e/GiG9ABHLWFzMXGDBJy3qw8TovL7JUVbhp6jfoKLdmpzKVFjAIynenqDAIii/Fx+8AAC+ChW+ERrmtbby2tu+CBTRb3LVgILITVHnuLq9AArZjY/25OT89fXDMjdrNOFWAAAA9UlEQVR4AbWSBZbEIBAFO4JHGWxc73/GbSIk6/4j1HuFA/xfsrwYk5dlwmyShLIxlIuEZJKFzJSqlMpkXScskmzaDrq2kXWvI24QkzTWOnDWmrpPmKSW0gOTUtc9IgOP+DMZXki6tbO0W7qShBpjPH5xnTPO6yy5GMN3u4TlV+SLbj1jdu52nNB+npCRraoObD1beoQuRElPkG0aOPuVdHAEH+Vld3U2yJNZpO1uctcElA4kDqLN0q0JcMfHGmx5O2LLR7G09NvMOafOHscUUF0baEKSQeGwOlcBZ0uLbalWsyV0b7TWZh/XqeM6qabk4wv2b3kCjiQW9HiZOhIAAAAASUVORK5CYII=",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": null,
+      "date": "Jan 13, 2025",
       "rich_snippet": null,
       "read_more_link": null,
       "rank": 1,
@@ -297,108 +251,99 @@
     },
     {
       "position": 2,
-      "title": "Meet Your Model Y",
-      "link": "https://www.tesla.com/support/meet-your-tesla/model-y",
-      "displayed_link": "https://www.tesla.com › support › model-y",
-      "snippet": "Learn the fundamentals of Model Y. If your Model Y was produced in 2020-2024, watch the Meet Your Tesla video series for Model Y produced in 2020-2024.",
+      "title": "Tesla Model Y Pros and Cons - CoPilot for Car Shopping",
+      "link": "https://www.google.com/goto?url=CAESiQEBxCJF14WXx-HkSDsfOI4WK6DKOcrPlXN_Kuxo1Z8sbx5RKfHFKGlMwWfHBNRtKOGwTFnxUzJzNIxZLqCvWTA03S3WGNDbrLZVlb1TrpBuS7HiPxIPGrblnFT-IJr8QBvR8Aqam84H_0x_KyImhYgMuURtXCgQZ0L7M6DqsvOZhXjyFHls6DYF6Q&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "displayed_link": "https://www.copilotsearch.com › posts › tesla-model-y-pr...",
+      "snippet": "The Tesla Model Y is a fully electric, mid-size SUV. From a roomy interior to a solid driving range, city and 117 MPGe … hits around 260 miles.",
       "highlighted_keywords": [
-        "Learn the fundamentals of Model Y"
+        "fully electric, mid-size SUV"
       ],
-      "source": "tesla.com",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAMFBMVEVHcEzJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAAAesVzGAAAAD3RSTlMAUN8sD8ly765CupmHHGCAdNj/AAAAx0lEQVQokXWR0RaEIAhEQVDU1P7/bxe0Ou2uzEvCTRxHgCku6cgxqGI9UmF4hFnOH0kek1QrakKi9SsRptmLA/IprZRWdXM0pn2J1hGt+yj5HnYAtHtdEXVUeh2V8FU0G3TooEHMYfUCMw1d58ttQPtc06utiwz4UnsO3ug6b2xhX5C2cDkS3kKIM5c9szs9N/jTjCM5kAwWB3Z7ue5ACBaeB6tvdga4D8+Evtlpdx+eicU3q3aDzyD7ZjVA36za3b/0Uv/28wEmtAuZGpjlaQAAAABJRU5ErkJggg==",
+      "source": "copilotsearch.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFXUlEQVR4AcWXA2OjWxRF8/5J1Hhs2zXHtm3btm3btqdWmpfadpuud1OPMpk8ndjr2zdn73Ml1npe1yB500wjeVFPL3/ZUL/8dVN90NsWusJ3bXR8aK/jU2ctX7prCeilIdBNQ7CnhlBfNeF91UQMUGEcosI03AnzaCdixjkRO0lJ/FQliTMVJM9VkLpAUZi2RB6YsVy+LHOVXJ62SCnJWiOTlNdTnUHyQGr445nB0PN5PcNHAWARAAgA/kEABAACwJK1WvYxe62sR+FO2R8562UCQG+QPNEYej7TG+KFEggA/kUABAA562RxuRtlPcStRPJYVUchAD4IEIQC9gF4qAjxVhLmpyCirxzjQDmmoXLMoxQCQGkPAALgfd4WqVzyyKnO8idqg+WXAN20+PdQEeiqIXxIS8zz/IjfPJGkvbNJ2jONhA0DiZvXgZiJGmInyASAwjbAJplFACyVPFLWCRQA2ATopOFLDx2RU3xIvXqEQnMYlvxcsFgor7IyyooLKUmNJe/DDdIOjCFhdh0Sp8tsAZC/VepvBSiwCdBOTYB3K5LO7KMkMw17ygpTEHCXtM0uJM+R2QLItwLwU4BWYs37dSfr7dPyo6wq69EXRASS9fw2mQ8vk/36HgXGICy5WUDN+0rTzGQeGkzKfNnPAPgpwJvmQnbPDmR/eFXzw4X5ZD66hnnBCCKGdRGXzhgnOGOe05e4dRNIPbWRPP/nWApyK96fk0Lm0eEOADQRR9+2HslXzlJVJempxG1eIFqwkeiCBoT1a0XEiC5ETXbHPH8AcWvGkbhrLmmn15P79iYlCRFkHhsnlkBevQR2A7xqpCF8xjghdV6FlLnZmNdMJ6CHliDXeoT4NCFsQBsiR3Yjaqon0QsHEbdedMS+haSd30LmjZ2kbvGp6II5it8HeNu6IRnPHlFVSWcPWLug3AeC3ASAbzPCBrYjcnQPTNO8iV48lPiNU0g+uEwosJqk1c622tA2wIv6wnAG+FCSmQFAUUIMwYO687mrmgoAnQBoQvjgDhjH9sI0w4+YpcNJ2DJDKDCP+CXdhREpBIDSQYB6GqJWLqaqUm9e4FMX3ddO6KUnfFBrjONd+HNWH2JXjBYKTCR2bqdqJ3QMwJoFQoH444epquhNS/jYwembLFAT2ttA5JiumOcOIGbZMKKntRNWXJMFjgM01JN87RIAZaWlGOeP/xagJowG1MU01RnThNY2wsgRgKu1ABZM+DlAHzWRAzWOpKHtJYg7epCqitm63ArgeBw78ic0Lp1fbb1p967yqatepOF/BSAU+NLHg+K0VACKkxMJGe7C5y4qBwEcMKI3LeuTdv9WTSteO41/L4O4qO0HcNCIqq04dOIwSnOyAbAU5BO7fUmFAq7qXwAoiZ0oJ3FBExJnqxzLgtdNrHZch8RTh4Cy6jxIOLiOEL+GBLsrCfVRiS74BmCknJjxKlJ3D6PI9IGs83OEAkorgCNxrOWTc0synt6rGTRKisl5/4SYNeNFELUWP64XbagmapgW88RGJK71JefJMSx5GRXvL8gi69QEO+LYxkDi79WO9AfXyz2hZuIpoijWSO7HR2S/uELuu9sUmvyx5GdTu0rig8nY42sTwI6RTMMX18bE711LUWIs9pQVJO/1GVLWdCR5tu2RzP6htJuGsJE9SDq2ibygd5RkpFBWVCCUKRFLU4QlN5Pi2JDyJUjZ2oeEGRoSZ9gxlNo9lgsn9O+pItBFRWi/hmIS6iFCaCDxG0aRsH4IcUvdiJnetLwNK8ZypV1juWMbE2saejsR5qckoq8C40AFpqEKkYZKK8DvbUz+963Z/745/b+3538BTlIxxk9ao+gAAAAASUVORK5CYII=",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": null,
+      "date": "Dec 13, 2023",
       "rich_snippet": null,
-      "read_more_link": "https://www.google.com/goto?url=CAESywEBxCJF10429ko63N_WNjxI87a2t1Y_MT8njP5WZf5wDLZU9iBLKok-_WGOwvNFvsNGzTK6qIVPftwymRqzpaIngeWjNDOhJLLGZsVOUPlOjRCQF9AKHTVztXKYM9CgzxFf_gC9wSQauqvSR6jbSWqczBwTkjVc8tm5tqt_kkdg9gbb4YxAjmYjjaLj-g0rCEippzPjj1Xd0vqq9Q_soSH5mvnZjntFxh64UliDJ8Wq5gdS1YG1wC2F_ZWmbyC1j4kDKG5ZpMieIunysA&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
+      "read_more_link": null,
       "rank": 2,
       "page_rank": 2,
-      "link_token": null,
-      "retry_after_seconds": null
+      "link_token": "sbl1.MTc5NjE3MDE1OXx8Q0FFU2lRRUJ4Q0pGMTRXWHgtSGtTRHNmT0k0V0s2REtPY3JQbFhOX0t1eG8xWjhzYng1UktmSEZLR2xNd1dmSEJOUnRLT0d3VEZueFV6SnpOSXhaTHFDdldUQTAzUzNXR05EYnJMWlZsYjFUcnBCdVM3SGlQeElQR3JibG5GVC1JSnI4UUJ2UjhBcWFtODRIXzB4X0t5SW1oWWdNdVVSdFhDZ1FaMEw3TTZEcXN2T1poWGp5RkhsczZEWUY2UXxDQUVTbEFFQnhDSkYxM0hSX19QVWNvb3AxcnVrX3hJTWVDalJZM0RQYWhISFk0aGhzYjBnWkcxNEN6dk91MUVYakdXYnFKTngzV1M1VTVUX2d1SUxyeE9mcXZ2ak5XY09KSjVyZUNQa213SDR5TTQ1cmRBV25pUUJRM0ZpZFJldWd0cnk2dmo4aW1lc05lUU9mMUl6eG9sanRRbWRrUXdjTWdGZ1UyYmtvRFRBUXEzTXRWRmJITEtySDZNdjVMNUFjN1psQUYwbXZKeXR8MTc5NjE3MDE2NzR8.Il2HY-b_b49hcMqsCMlwXg",
+      "retry_after_seconds": 6
     },
     {
       "position": 3,
-      "title": "Tesla Model Y",
-      "link": "https://www.google.com/goto?url=CAESZwHEIkXXdsf2M_W92REm9nFVIy_ky7p6lr3UCSgUWEeJRoOof8R-TY2dfC0F7tWxzc6kWl-pZ2VtudY4ZYQJHnZnx2cOImcF0IWIi_WC_BFt5lEJkpFwYhIHIZU14mUwvLrI-7Mchx8&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "displayed_link": "https://en.wikipedia.org › wiki › Tesla_Model_Y",
-      "snippet": "The Tesla Model Y is a battery electric compact crossover SUV [6] the best-selling electric vehicle of all time, having sold more than 2.16 million units ...",
-      "highlighted_keywords": [
-        "a battery electric compact crossover SUV"
-      ],
-      "source": "en.wikipedia.org",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b+u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz/6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1+flswMu1EQZ3xlE7lK8eKDkjtwE+crBMV+wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk/9ryhFMAAAAASUVORK5CYII=",
+      "title": "Tesla Releases Stunning New Video of Model Y Features",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXCTWXpaPfDQ-niSqq5aF8szwPQHGycyUDuwpdmjZb_d75U2X8rrTQ08WrTNtQ5XVdOzpB1cIle435FIQhWQxnGc8BwihxzIyzmicQ-3dhCXSCoZA9Qi8JFEptvItc9NKsrys&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "displayed_link": null,
+      "snippet": null,
+      "highlighted_keywords": [],
+      "source": null,
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAhUlEQVR4AWNwL/ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI+RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D///feYzXIJBeBigH04BVW/9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg==",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": null,
+      "date": "1 year ago",
       "rich_snippet": null,
       "read_more_link": null,
       "rank": 3,
       "page_rank": 3,
-      "link_token": "sbl1.MTc5NjE1MjkwM3x8Q0FFU1p3SEVJa1hYZHNmMk1fVzkyUkVtOW5GVkl5X2t5N3A2bHIzVUNTZ1VXRWVKUm9Pb2Y4Ui1UWTJkZkMwRjd0V3h6YzZrV2wtcFoyVnR1ZFk0WllRSkhuWm54MmNPSW1jRjBJV0lpX1dDX0JGdDVsRUprcEZ3WWhJSElaVTE0bVV3dkxySS03TWNoeDh8Q0FFU2NnSEVJa1hYeTZ6M1BxR25FeWhlVGp4dmVvMEpyZHFRVWlNQ2xoQTdiZkEyQWNjdE1BMURUMHZyN2o2Z0s4VTVCRkxfMW9FNURLY2FZbmtpS2xSWXFVZXVuWHYwSVBWY2g4T3hYbkFOb0d0Tjl0eE9jdDZtV3RyY2F0aXhCS0tfSmdaUVZ2V1l5aEVybXBQNFFZWjdaT05EbHd8MTc5NjE1MjkwNTF8.6ysvQ6UoQCPpw758Bf7_Pg",
-      "retry_after_seconds": 0
+      "link_token": "sbl1.MTc5NjE3MDE1OXx8Q0FFU1p3SEVJa1hYQ1RXWHBhUGZEUS1uaVNxcTVhRjhzendQUUhHeWN5VUR1d3BkbWpaYl9kNzVVMlg4cnJUUTA4V3JUTnRRNVhWZE96cEIxY0lsZTQzNUZJUWhXUXhuR2M4QndpaHh6SXl6bWljUS0zZGhDWFNDb1pBOVFpOEpGRXB0dkl0YzlOS3NyeXN8Q0FFU2NnSEVJa1hYd3JCSUtBNU1mVk84LXY5RVJaUTVsRS10cklMaVBDNTJtLTlnZjJzUlQ2T0xfeXVlUmc1ajVPTWJJeW4za1k0RTR2V1Q5cmdaSTF4ejN3cFlMeU41N0Z0Q0FMTzhRVUFTeFdYRFlmMHlBVUlSWjd3dU9XUEZnYlhVLVZmNHpKOHhOY0xpOTZKM3EySEtxQ21rS2d8MTc5NjE3MDE3NTB8.oPypVqi7ZrO3M4JZSdxiUQ",
+      "retry_after_seconds": 14
     },
     {
       "position": 4,
-      "title": "2027 Tesla Model Y Review, Pricing, and Specs",
-      "link": "https://www.google.com/goto?url=CAESZgHEIkXXtPGq_z9QdAvo2OaO7MfOV_zFe55daM529l5nO8XgBU5e_65a_UMhw77dhwzWI_z6cODcw3vqHAQkKQLOu3Ootm-0yA0J1ablb3_3RtwNbKLHPWwqjGvXtjBJ9LsvOFsEFw&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "displayed_link": "https://www.caranddriver.com › Tesla",
-      "snippet": "The price of the 2027 Tesla Model Y starts at $41,630 and goes up to $63,630 … an impressive 321 miles of range when riding on 18-inch wheels.",
-      "highlighted_keywords": [
-        "starts at $41,630 and goes up to $63,630"
-      ],
-      "source": "caranddriver.com",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAPUlEQVR4AWM4LKT/n5541EIq4FELRy0ctXDUwvMMEob0xAwMaTsM6YoZEtb9pycetZByPGrhqIWjFo5aCADX3Apf6JpjCAAAAABJRU5ErkJggg==",
+      "title": "Tesla Model Y Performance Review — Is It Actually Worth It?",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXYbaXcvkPVeD9shLhoD35ZKl1dpNQmpUjCQ2wlqsgs23_agx1mIzuAaZ6T-T0x1pFu5CjAR0sgpG6Opq1_b_WVN6D6pXReEbVmzkAFd5PLqlkv_9Cyf9jj2Bn5iqdLEl0eVw&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "displayed_link": "https://www.youtube.com · Sep 12, 2026",
+      "snippet": null,
+      "highlighted_keywords": [],
+      "source": "youtube.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in/WetLI+f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX+NtzX+CIQlfVbgS0lcP4jAVNt/UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB+Ucg/xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9+kmj3juBeDw2BkSxBCyBO+9s03HRLVCoAAAAAElFTkSuQmCC",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": null,
+      "date": "Sep 12, 2026",
       "rich_snippet": null,
       "read_more_link": null,
       "rank": 4,
       "page_rank": 4,
-      "link_token": "sbl1.MTc5NjE1MjkwM3x8Q0FFU1pnSEVJa1hYdFBHcV96OVFkQXZvMk9hTzdNZk9WX3pGZTU1ZGFNNTI5bDVuTzhYZ0JVNWVfNjVhX1VNaHc3N2Rod3pXSV96NmNPRGN3M3ZxSEFRa0tRTE91M09vdG0tMHlBMEoxYWJsYjNfM1J0d05iS0xIUFd3cWpHdlh0akJKOUxzdk9Gc0VGd3xDQUVTY1FIRUlrWFhZSVg1YmZFWXpURlA1SW9CVElKd0RaZFRHbHZlT2dIWkoxX3RzU2RpcDhrR25mekwtaWFYaV9VVzd2YnJjR2ZIM0RxQldTeE9lTHpLYUF4UTdBb2VRaFl4RFl6djJJVkFlem1Vcmxucy10NW1waW1hNzdRcmJoMUU2WWVmNHpZNzhEY2VrclNpcGxVazdnNC18MTc5NjE1MjkwNjF8.sgMX2aVAucYKF8I_UVXcmQ",
-      "retry_after_seconds": 0
+      "link_token": "sbl1.MTc5NjE3MDE1OXx8Q0FFU1p3SEVJa1hYWWJhWGN2a1BWZUQ5c2hMaG9EMzVaS2wxZHBOUW1wVWpDUTJ3bHFzZ3MyM19hZ3gxbUl6dUFhWjZULVQweDFwRnU1Q2pBUjBzZ3BHNk9wcTFfYl9XVk42RDZwWFJlRWJWbXprQUZkNVBMcWxrdl85Q3lmOWpqMkJuNWlxZExFbDBlVnd8Q0FFU2NnSEVJa1hYVGFDOFdUcHA2aDRzUl9UU2JkeFM2MWstS3NlLUdEMjNtWWdvNmN2SFE3TGI0TVJHN2ZLdVBjTTZHdklZa0g1X3c3VGgyOUlfMVRsbGpiOWtpNTRGQnFNbjVIZlJ4U0JlU3NUTElpdzdCRVZPMWlFOTVTenRIRzRTdURUMVVEcG0tb1RKblNRM25VZk4yMzltNGd8MTc5NjE3MDE4Mjh8.xKowMsKDwqfp7zrUFn_lgg",
+      "retry_after_seconds": 21
     },
     {
       "position": 5,
-      "title": "2026 Tesla Model Y Prices, Reviews, and Pictures",
-      "link": "https://www.google.com/goto?url=CAESYgHEIkXXEZeX8YmBSSlkCaAilDKiZYpyCL7UaXej_UcbqnzqihoxJ8igm5flYVT_g7KQsZMFxk8UXt_O61XTyKvoe7RqnZdzykIg5KcK6qFkzfEAutlPlcpGEJc2tQmVmYKg&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "displayed_link": "https://www.edmunds.com › SUVs",
-      "snippet": "The 2026 Tesla Model Y offers a spacious, comfortable interior, quick acceleration, and over 300 miles of range. DD) - $39,990 MSRP … tows up ...",
-      "highlighted_keywords": [
-        "offers a spacious, comfortable interior, quick acceleration, and over 300 miles of range"
-      ],
-      "source": "edmunds.com",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEUAAAAAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuUAfuU0w/qMAAAAEXRSTlMAIGCAr79wj/+fEEDP7zDfULXNHssAAADWSURBVHgB1c9XFoMwDAXRZ2SRcaHsf7WxTnr/zqXDALb+Spos+1m2OenJgSel6l6BYq21JKVxmAt03ZlZVl2tkSwc7v4P0wZsVYEww6qwm+1OaYSmgFumGR7P5LBAbYS5hdJaWte6MHgEsHRe9HOQWuYjj2lp46NNQ+OLJsmAvDtP+p4BOwVdqk8/WqrkUE6BS+p0O0ebdeLvBfz8i7kakac2pHhCqRNwOAdnnjQk58qeZ9HNOncmSeuvaYpA9wedQNVwTp8RFBaG9CXYs/uuF7vH7f9wBK0+EDvAk7ZEAAAAAElFTkSuQmCC",
+      "title": "Tesla unveils Model Y SUV, expanding into popular segment",
+      "link": "https://www.google.com/goto?url=CAESmQEBxCJF1zVnaMNl19LZUiFU454mVFYfbc2X5nifpJ8MRxdmI_ZvJCINMQXSuaVPZ0PgnEuOi3y9v6H9ckqwOOVqfPOEk09u_tQikOSdIuphgJO0jHCTiHXC2bvKHc15p4zFHXdXqf8IlaGwqR5kfo9ww6JT6lq2jein16hpkB3Dj7Z6oEoC2fnTHyXv80agY4-SnI_H_X3NtUM&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "displayed_link": "https://www.foxbusiness.com › features › tesla-unveils-...",
+      "snippet": "The all-electric, mid-size SUV will start at $39,000 for the standard range version, which the company said can go 230 miles (370 kilometers) ...",
+      "highlighted_keywords": [],
+      "source": "foxbusiness.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAArlBMVEX////I0txfdpVpfpuxv87U3OSFl67d4+lddZR/kqu7xtMADlUAJ18AG1oAAVMAJF8AIV0ANWiPordAXYMAFFd0iKN4jqgABlMrT3mfr8GXqL0AL2QALmMlSXUAMWUWPm1Ua4w1U3vs8fYAK2IAHVpSdJdKZYgcQXBog6Fifp1eaIqHj6j/+fmztcU+TXbHxtLo4+j12t3bh5PdkJrjlJ3Of42lscK4xtOlustHbJFLnk0cAAAA+UlEQVR4AeUPgwHDQDB8xPzYutROsv9gdafo2eD+B3hBFAWJk5GIZFkQMBYJT4nySUqqphtUMi3bMh3X85nnYj9A36QeRlGcpJkcpjbK8ySVXEkXf8miJL6WVLWbmI7YaEj0JNv9JttEb7rmndQQbbS4t2hffJNexfNKm4a4ShtUpM0QpRlqv0nDfUpqpW5qMWIR0MWxpTr+vLJab56wXe1W2/0w7A+7IcpJwr+Tx9P5cr5cLufrS5xO5/P1fPOZ/E5OHaCIixCgeJxmAAcBvQHgz84FRsTRGEboWLeMcQTdDN1nLO8zyWHxxNAtrh2HORKjCvMx9zfwAHIDGjSQzz1cAAAAAElFTkSuQmCC",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": "Nov 22, 2026",
+      "date": "Mar 15, 2019",
       "rich_snippet": null,
       "read_more_link": null,
       "rank": 5,
       "page_rank": 5,
-      "link_token": "sbl1.MTc5NjE1MjkwM3x8Q0FFU1lnSEVJa1hYRVplWDhZbUJTU2xrQ2FBaWxES2laWXB5Q0w3VWFYZWpfVWNicW56cWlob3hKOGlnbTVmbFlWVF9nN0tRc1pNRnhrOFVYdF9PNjFYVHlLdm9lN1JxblpkenlrSWc1S2NLNnFGa3pmRUF1dGxQbGNwR0VKYzJ0UW1WbVlLZ3x8fA.I89NRzhJD5YS6YjpKnxMqg",
+      "link_token": "sbl1.MTc5NjE3MDE1OXx8Q0FFU21RRUJ4Q0pGMXpWbmFNTmwxOUxaVWlGVTQ1NG1WRllmYmMyWDVuaWZwSjhNUnhkbUlfWnZKQ0lOTVFYU3VhVlBaMFBnbkV1T2kzeTl2Nkg5Y2txd09PVnFmUE9FazA5dV90UWlrT1NkSXVwaGdKTzBqSENUaUhYQzJidktIYzE1cDR6RkhYZFhxZjhJbGFHd3FSNWtmbzl3dzZKVDZscTJqZWluMTZocGtCM0RqN1o2b0VvQzJmblRIeVh2ODBhZ1k0LVNuSV9IX1gzTnRVTXx8fA.ngFaFS9BAq_slLvXDM4Kkw",
       "retry_after_seconds": 0
     },
     {
       "position": 6,
-      "title": "Tesla Model Y",
-      "link": "https://www.google.com/goto?url=CAESbwHEIkXX93t8iWhW1aMgyVj8RzWkpwdxnbl9a5cRwB0I3sN4AYJAfBRziAnCRNFfYNzmVZjPVMhV8Hg5fmQJxsECeGFt_XlptC4WEDZvMTe3Zua3PaZwyWQQCU2XliiAnv8utQPedejxtvwbpen7Og&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "displayed_link": "https://www.consumerreports.org › cars › tesla › model-y",
-      "snippet": "The Model Y is an electric SUV based on the Model 3. The AWD Long Range has an EPA estimated 326 miles of range. It's a five-seater, but a seven-seat option is ...",
-      "highlighted_keywords": [
-        "Model Y",
-        "Model"
-      ],
-      "source": "consumerreports.org",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAARVBMVEVHcEwArUwArk0Ar04Ar04ArEwAr00ApkMArE0AtE8AulIAsk8AtlEAq0oArU0AsE0Ar04AsU4Ar00Ar04ApksArk0Aq0zy7w09AAAAF3RSTlMARYStvVORBCzu///+Hf/M/972oRBiOTBEo5MAAAEJSURBVHgBzZAHlsQgCECxF5CgJrn/UVfcqTeYn6r/SYPfxFjnnTUAIdp/THqo7EpFRCLfbKUHrm0XCvE/lQ/hB9SzhlQngiJC3iHzKKXIsjPBedBSfcbZyZ+2MvpgrhUBR4OAstYrf7pthrjkPDWcCN8wifG4QUnwkq2jyo4s9lH3v3QttYk77EAZAT4kj961RnIJiohcX1IQ5dGKFjvPT8miz67DLlmupPXkpFK6H8IYdSsPZCz2zrc9rkdBkVi62ZFQWLAffWAJdrdy6gGvuZpbdmkRxqKTcSdYZMELtq20ayByk0SlzpRKA8X4QZWKD2Dr+B/fGKNO+CeHK2SNcufcklauwK/xB7xWEmVr7OCKAAAAAElFTkSuQmCC",
+      "title": "Tesla Upcoming Pricing for Model Y (in case you missed it)",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXjmsHwk9ZKOFdIuY2209N137oIgNKzIQjUeTLRPiGZAztD_4PqVzXT4uUG-GbS8GsQ1OxMrTlKKCyF12EM2rAQX66htU4Banh7Smz7UarVOqQ8fWdQNutx88z9Kll6LEk8tA&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "displayed_link": "https://www.youtube.com · Mar 28, 2025",
+      "snippet": null,
+      "highlighted_keywords": [],
+      "source": "youtube.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in/WetLI+f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX+NtzX+CIQlfVbgS0lcP4jAVNt/UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB+Ucg/xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9+kmj3juBeDw2BkSxBCyBO+9s03HRLVCoAAAAAElFTkSuQmCC",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": null,
+      "date": "Mar 28, 2025",
       "rich_snippet": null,
       "read_more_link": null,
       "rank": 6,
       "page_rank": 6,
-      "link_token": "sbl1.MTc5NjE1MjkwM3x8Q0FFU2J3SEVJa1hYOTN0OGlXaFcxYU1neVZqOFJ6V2twd2R4bmJsOWE1Y1J3QjBJM3NONEFZSkFmQlJ6aUFuQ1JORmZZTnptVlpqUFZNaFY4SGc1Zm1RSnhzRUNlR0Z0X1hscHRDNFdFRFp2TVRlM1p1YTNQYVp3eVdRUUNVMlhsaWlBbnY4dXRRUGVkZWp4dHZ3YnBlbjdPZ3x8fA.6VXK0WmUKBHC6zSG8JF7Kg",
+      "link_token": "sbl1.MTc5NjE3MDE1OXx8Q0FFU1p3SEVJa1hYam1zSHdrOVpLT0ZkSXVZMjIwOU4xMzdvSWdOS3pJUWpVZVRMUlBpR1pBenREXzRQcVZ6WFQ0dVVHLUdiUzhHc1ExT3hNclRsS0tDeUYxMkVNMnJBUVg2Nmh0VTRCYW5oN1NtejdVYXJWT3FROGZXZFFOdXR4ODh6OUtsbDZMRWs4dEF8fHw.z66PwTAUtMZ-3pHIrGuwZw",
       "retry_after_seconds": 0
     }
   ],
@@ -418,7 +363,7 @@
   "local_results": [],
   "related_questions": [
     {
-      "question": "Why is Model Y so cheap?",
+      "question": "How does the Model Y handle in snow?",
       "type": "ai_overview",
       "rank": 1,
       "title": null,
@@ -430,7 +375,7 @@
       "references": null
     },
     {
-      "question": "What are the downsides of a Tesla Model Y?",
+      "question": "Is there a $30,000 Tesla?",
       "type": "ai_overview",
       "rank": 2,
       "title": null,
@@ -442,7 +387,7 @@
       "references": null
     },
     {
-      "question": "Why is everybody selling their Teslas?",
+      "question": "What's special about the Tesla Model Y?",
       "type": "ai_overview",
       "rank": 3,
       "title": null,
@@ -454,7 +399,7 @@
       "references": null
     },
     {
-      "question": "What year Model Y to stay away from?",
+      "question": "Is Tesla making a $25,000 car?",
       "type": "ai_overview",
       "rank": 4,
       "title": null,
@@ -466,188 +411,114 @@
       "references": null
     }
   ],
-  "related_searches": [
-    {
-      "query": "Tesla Model X",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+X&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhDEAE"
-    },
-    {
-      "query": "Tesla Model Y price",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+price&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhaEAE"
-    },
-    {
-      "query": "Tesla Model Y 2026",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+2026&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhQEAE"
-    },
-    {
-      "query": "Tesla Model Y Premium",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+Premium&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhOEAE"
-    },
-    {
-      "query": "Tesla Model Y Juniper",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+Juniper&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhNEAE"
-    },
-    {
-      "query": "Tesla model Y usa",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+model+Y+usa&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhMEAE"
-    },
-    {
-      "query": "Tesla Model Y used",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+used&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhGEAE"
-    },
-    {
-      "query": "Tesla Model Y 2026 price",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+2026+price&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhFEAE"
-    }
-  ],
-  "people_also_search_for": [
-    {
-      "name": "Tesla Model X",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+X&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhDEAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Tesla Model Y price",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+price&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhaEAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Tesla Model Y 2026",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+2026&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhQEAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Tesla Model Y Premium",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+Premium&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhOEAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Tesla Model Y Juniper",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+Juniper&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhNEAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Tesla model Y usa",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+model+Y+usa&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhMEAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Tesla Model Y used",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+used&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhGEAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Tesla Model Y 2026 price",
-      "link": "https://www.google.com/search?sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&q=Tesla+Model+Y+2026+price&sa=X&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ1QJ6BAhFEAE",
-      "thumbnail": null
-    }
-  ],
+  "related_searches": [],
+  "people_also_search_for": [],
   "news_results": [],
   "inline_videos": [],
   "shopping_results": [],
   "perspectives": [
     {
       "position": 1,
+      "title": "The Tesla Model Y was the #1 bestselling car overall in France and Norway in November 2026. Tesla registered 9,211 new cars in France, up 479% from a year earlier, one of the company's best months ever in the country.",
+      "link": "https://www.google.com/goto?url=CAESqAEBxCJF1-wpwMQid7eFVjq4JrFqeUL5vpos_JyCeVzG0kjb9Pds86DVWkOFCYwrgzjsnIkVAjNfI9B84UZ-IL5FrA9CQgnS6J7VFQwi_AgHqIJhT_ELsSo36WqjJVvBflCRNr-Ae8g3bPHI3nyIAVEekmJt92e9t-YGeXi1lAyeeiEg76MbJ1L65bWOK1HJRN5eCzJSYtq0zJNxaidJqgoTObQfbnBNjPY&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "SawyerMerritt",
+      "author_description": "Tesla investor & Model Y owner",
+      "source": "X",
+      "date": "8 hours ago",
+      "duration": null,
+      "extensions": [
+        "910+ likes"
+      ],
+      "thumbnail": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc1Nzc3Nzc3Nzc3Nzc3NzU1NzU3Nzc3Nzc3Nzc1KzU3Nzc3LS03LTcyLTc3N//AABEIACAAIAMBIgACEQEDEQH/xAAZAAACAwEAAAAAAAAAAAAAAAAFBgEDBAf/xAAtEAABBAADBgUEAwAAAAAAAAABAgMEEQAFEgYhIjFhcRNBUYGxFDJSkSNCof/EABcBAQEBAQAAAAAAAAAAAAAAAAIBAwD/xAAcEQACAgMBAQAAAAAAAAAAAAABAgADBBESMSH/2gAMAwEAAhEDEQA/AG5uHEyxtLMdttlLrmlLbe61Vfwn/MANpZmcNrTEyBhp6Wne+XftaFbhzFqPPoO4xRtpMks5pkzSVk0+HNQTqryIAG/kT5Y2vMyY2Yy3YNeEuUPFC02aCUp/fD6j3wXbkTTHrFj6PknZeXmrumJtBEbjSHuFl9o2hRAJ0kXwqoE+ho4nawSIsJ5UWY6HUIoNoITZPsSew3m8aQ/KbXMXLbbREjKbfQRuUQlSVbzfQ7sBY2bmZP8AqlPJJAIDQNE2Qb9r+cBbNj7Jl1rW2hFJ3P1TXIK3kWpphLRVVgnkfTBXNpTi3mJsqGmTEUnUUlZ0tuDhBXy5hFg9DvxVkeyiIcZTuYrD7+lKkNJJ0J1cgfy+O+Gr6VWTSzOBcVGS2b0pHCEgWCBz5HthssWNW6N0YoyZshvJJ0hhqQxCecTu8QqSD6iz9pIq+V9cL0CeULWUqeQvw+Eo5jHVoDUh5EgvBOmQlCloVR8lcNjy4hu6dThbznYhopMvJbZlBJ/gukuV+J/qT+u14gXQnZNTOexP/9k="
+    },
+    {
+      "position": 2,
+      "title": "Tesla model Y Keyed by my locksmith",
+      "link": "https://www.google.com/goto?url=CAESlgEBxCJF16sPgsccHBSILjNj-5xpaZ76b34beE71cHoQyimiSULP_BWHhScXVK2j_YtmNoQZjW7im9WStXHAXl_oXLu3N19Lj_1DlkNOt33HyIZ9mi-HgfQ_DykRX_pJzkuH6JAdeVE8ZNZZjFr58zPQl1O1cFVvjIsgyLjg1DR72g2JcFXw9B-_otrhQuCusbGJ2iSyCxE&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "r/TeslaModelY",
+      "author_description": null,
+      "source": "Reddit",
+      "date": "22 hours ago",
+      "duration": null,
+      "extensions": [
+        "180+ comments"
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe-0JOOvj6WdVQP7R1Q7czjifNcl-fy4-1J_d-kpH3mz80WBnLqmHrLpRHtb1x85UQJKhyQD_PKsw3iQ0yKfFBsUW1YmHAmR8yjBbj9HmU54sjDQ&s"
+    },
+    {
+      "position": 3,
       "title": "Tesla's INSANE New Model Y Ultra For 2027!",
-      "link": "https://www.google.com/goto?url=CAESZwHEIkXXVfDiPIwhO6mUCBk2qiMPtgyBHzn0KG1Pvq5X3d0wbq4UUg9akIJ5rOmJGAUTk2e3X54s5iF6x6soLyhxk6WSARLBopTCzNquVYxTIgdfGu-CVDMH6dj1jg0AuY-LUdh7kx0&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXxMgdK-S0KE_sb02ejw__r7qzWqdLC1h8LPvxtqeij0cifGDj0lLiipWjxIYiFd-VdJwHC61_21yhTtouGukYGuYQmMv1MD82igp5hXuRgd7q86I7PPU4I8Yoxdblb-4m2T4&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
       "author": "Robert Rosenfeld",
       "author_description": "Technology video producer",
       "source": "YouTube",
-      "date": "22 hours ago",
+      "date": "1 day ago",
       "duration": "20:28",
       "extensions": [
-        "68.6K+ views"
+        "75.7K+ views"
       ],
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRKiE7R7VbUjPfVLpzoua9KKstLUHoUM4x7_NfnIlXhfMecL9sOguyNqEs_1TvxtvPXobYNXkbrR2vPscZV0B2g-GTDumHuQ&s"
     },
     {
-      "position": 2,
+      "position": 4,
       "title": "2027 Tesla Model Y review",
-      "link": "https://www.google.com/goto?url=CAESfgHEIkXXPhQEpW8NMfq62ykb47PzTumhwJhwhltI91RCyjZSRBdFZXLt3CcfgB8UtD0WsCLxbSP2sbPqhUSfyszpu8_OYNHYRY73DZCm5-OTXeHzfsJRIYTbqm__BSxuQeo_rcYm2vUTl40rDpYozRzbWsZvRiV34sQSjiQ6uQ&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
+      "link": "https://www.google.com/goto?url=CAESfgHEIkXXBQZHmrKNWIje9I8FRYqaTgWOhFIIdu7WSDvCHxTFZIcE5TLQNbshCDjeRCB1aqhJ4Wz3D-XlxeLRnX9t7zep2rAXfqtHuLKbEBleJxCpqrh9VfkC6UFPHhAhWoi_X1F4K4g5uz0O04kPw209e-h6FhlU4MfsWFy-og&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
       "author": "Josh Nevett",
       "author_description": "Automotive journalist for CarExpert",
       "source": "CarExpert",
-      "date": "16 hours ago",
+      "date": "21 hours ago",
       "duration": null,
       "extensions": [],
-      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZdyacXakQIHmgvoFTcwiWfiCMRoptOHARvHbcLyGprOLy_KPZyvU_zlvBbt_hpPFxu0vEYkkgOjTvIURL4YoJg2aRoXpjHn8mBwJuUMxBCKSgbjA&s"
-    },
-    {
-      "position": 3,
-      "title": "Tesla Model Y L vs Model Y Premium - What They Don't Tell You",
-      "link": "https://www.google.com/goto?url=CAESZwHEIkXXJhzMHa1RtYEZ8TTPQ9S1WuI7XwnZNNuTXUZtRHnxNjIKNzYmtTkJNVOLsENEm12_G-3kgAmZLgH9y81n-tyOkJr377iiZAbSbnlWcXERUYX9kwRpWieesX4g4PWO_BY1bto&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "Gjeebs",
-      "author_description": "Car enthusiast",
-      "source": "YouTube",
-      "date": "5 days ago",
-      "duration": "29:05",
-      "extensions": [
-        "250.2K+ views"
-      ],
-      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwkKV0y0Jjr3AYnesG1usV2uwbANfoLs9lbLxYN7JlZNsXF0pS3kfsdy_zwNGLJMBw_IwFXz3UUmk6KTvQf9jbSo5UGWL1cts&s"
-    },
-    {
-      "position": 4,
-      "title": "The Tesla Model Y was the #1 bestselling car overall in France and Norway in November 2026. Tesla registered 9,211 new cars in France, up 479% from a year earlier, one of the company's best months ever in the country.",
-      "link": "https://www.google.com/goto?url=CAESqAEBxCJF1w_NLjSXAB29oTUF2_SvqxEfUJDt44irwL7M7QipRVhfaviEbNjfHx9y4yk6opLcc0bGBHvAoOzmRw9JMMR894CfQrPdCmN3rMmZNUdj86TcWwU0aKoxojiruNIjhyonPsKMY6LGaDNYYfATdGiVHYiDfRVcGXHjmEtTHROko0O5Y_ymsPBK3LLUPorOdXwOjZ23j-6ijTjMGBaETMeCMYXCVXs&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "SawyerMerritt",
-      "author_description": "Tesla investor & Model Y owner",
-      "source": "X",
-      "date": "3 hours ago",
-      "duration": null,
-      "extensions": [
-        "210+ likes"
-      ],
       "thumbnail": null
     },
     {
       "position": 5,
-      "title": "The Tesla Model Y is overall the best car to buy right now 👀 #tesla #modely #teslaflex #electriccar #teslamodely",
-      "link": "https://www.google.com/goto?url=CAESZwHEIkXXxknrtCQqsAk1PhOipIlQHLWYSbGlSRFClx0UvndlW3cyoJh8FxERPXtUa9CVd6DquF85FfqPBXGOuMKAgi9btSJrcTchfE9yFNOQMp67tXWaqueO63cPcIy6J0V5Z5R0qo4&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "tesla.flexx",
-      "author_description": "Tesla referral & accessories",
-      "source": "Instagram",
-      "date": "1 hour ago",
-      "duration": "1:00",
+      "title": "Declined Delivery (2027 Quicksilver Model Y)",
+      "link": "https://www.google.com/goto?url=CAESnQEBxCJF11MEZsD9V7RWEbfNf9aR3fYUrQcGI8JwgycNBF3ORyY4FewVYd7ErxC7-sRSjPZID5GY5QgPelr_wFX1JzneOC-6s8HfOzj8gCiu6w6ObsfA2eM8kcauA09Jwxu9-535wlOSqVGq7RjZONzOneXIc9Q_cTkw87FTbLuO0xxnMka_POAQMp7BSqQ00PnbkwI4uTiNOb2j6mlk&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "r/TeslaLounge",
+      "author_description": null,
+      "source": "Reddit",
+      "date": "2 days ago",
+      "duration": null,
       "extensions": [
-        "20+ likes"
+        "140+ comments"
       ],
       "thumbnail": null
     },
     {
       "position": 6,
-      "title": "Why the Tesla Model Y is the BEST Car to Buy ⚡️👀",
-      "link": "https://www.google.com/goto?url=CAESZgHEIkXX35DcTdpfLHaP5F3OdbUZDdfpOn4BN2B1FQCms0m-W4vKpj2CT8y3YYCYxatofGOYRCpIURTdOvChtURycz_AFRRnGG0k8U7zJJQAD7YEsTfRT_lKhj7l_JgXe4gS7llkRA&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "Tesla Flex",
-      "author_description": "Tesla content creator & reviewer",
-      "source": "YouTube",
-      "date": "1 day ago",
-      "duration": "1:01",
-      "extensions": [
-        "2.7K+ views"
-      ],
-      "thumbnail": null
-    },
-    {
-      "position": 7,
-      "title": "Tesla Model Y Performance Delivery Timeframe in SoCal",
-      "link": "https://www.google.com/goto?url=CAESlAEBxCJF1yENHgRuGX34vAL8z9Jf911aRvXAhKt7tNeVSRf3cuMIgsxwNjIDEQgexvN0TD5--kFjQaT1D_q-zOOjSmjdQl_H_FVylbCgb9l7ix_g94cghjYti0W6ih5kXoXhVepzikXRK_jdf2QG26lcQo2sdWZJWIik9PSdhDNZpnDf3EzkT1Lc-_RnP6rf4ScxhyHf&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "Facebook",
-      "author_description": null,
-      "source": null,
-      "date": "16 hours ago",
+      "title": "Tesla Drops Hot Model Y December Lease Offers—Performance Trim Gets Cheaper. Looking at a Tesla Model Y but not ready to buy? December's lease lineup offers four configurations, different monthly payments, and a 36-month term.",
+      "link": "https://www.google.com/goto?url=CAESxwEBxCJF14ka7TkH3AFlMouHiSYhN-f_TYwjTp3awGQjJdenmtPpC0Ek4K7bzJaUIJMiSwsmhPX6icCYnmfEeHAiCsTebXNBA3EcoIAUThZ_8o_roecUqARTUgLL7NvdFcP60_vNH7SW3ae0unIyO1TKWm8xuazra4GtuN0P9jrKtMkjGLv60ufRN6--tTkF0OlhEJJ3aSFXlru2HlF-xnySwd0TIi_WNzt60was6NB9yWxpCPhGuZKbmFNwJSzc8we1FtC55jTZ&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "Autoblog",
+      "author_description": "Automotive news website",
+      "source": "Facebook",
+      "date": "2 hours ago",
       "duration": null,
       "extensions": [],
       "thumbnail": null
     },
     {
+      "position": 7,
+      "title": "Why Every Carmaker Is Terrified of This Car",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXauEwxK5gBAW6QLiXglfF3YzW0K8grWDv3xurCQD_er2FifdyFuy2ee9TpYnSqPUJ7B5jADwUrGRWyOPyfHl4E0_1JdvE-iqTga-L29nxvxX3sMwSZQ3nrr15_ypUrDHIjHs&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "Tesla Jigsaw",
+      "author_description": "Tesla news & commentary",
+      "source": "YouTube",
+      "date": "1 day ago",
+      "duration": "8:32",
+      "extensions": [
+        "41.8K+ views"
+      ],
+      "thumbnail": null
+    },
+    {
       "position": 8,
-      "title": "Tesla Model Y passes the VW Golf to become Europe's second-best-selling car of 2026 through October, 5,218 behind the Dacia Sandero",
-      "link": "https://www.google.com/goto?url=CAESnQEBxCJF12ZE5xiZkcUNt6J7zF64_dSXEMOJxInFA2GLtY_Nyot8yWKN85BRnqIPQXOQjn86deAGan633h1Rc9TzdYrkn_G8mHAhgpemhlFBmjHw4qqMS84mfrVCn48LLrVZi2soLQ2veSf8NvCCjr3gIoPb5rXA5b1thu23JLGYf8X6aQ8C99KMoZaVpa6b0gaL4mPl0DY1cRDVG3S9&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "r/teslamotors",
+      "title": "Hey im trying to get rid of my tesla model Y",
+      "link": "https://www.google.com/goto?url=CAESmgEBxCJF11LYukEh5dLY6luOAIya0pLg9b6Ox9Ooqtenxaj3b1M3qSVK5Gzh3KQDqUdX8EQMaDx3VRPmy4oS2tDJZU-c6H6EiKOE1FhWytH7FqH_Gz1GMRvGvswGRsCo2bupnCzqnPU5lNunduoyzlgNwEztk5IKSWgp6jGgfX8AzQXpEX41exNpoNdPun9NJctaSBiIZH-cIPcH&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "r/ModelY",
       "author_description": null,
       "source": "Reddit",
-      "date": "19 hours ago",
+      "date": "1 hour ago",
       "duration": null,
       "extensions": [
         "20+ comments"
@@ -656,56 +527,56 @@
     },
     {
       "position": 9,
-      "title": "Tesla Model Y Review 2026",
-      "link": "https://www.google.com/goto?url=CAESbQHEIkXXiIoLHRZO1zTBZAOHjihYVXbDxz9QdsyXMgmK43oZAvQ4R9OYRxctzZ4PTFh2Pp7wtDU6GGi1EIj0Y0Cj7hyy4aEANQ0lIcivlYNHRbSAog-u8mamrbOYUkf9BvbJmRi2wB4NQ5OLHAw&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "Top Gear",
-      "author_description": null,
-      "source": null,
-      "date": "1 month ago",
+      "title": "The Netherlands reported 1,386 Tesla sales and 3.8% market share in November. BEV penetration is 57.6% and Tesla has 6.6% of this segment. 🇳🇱 • Model Y best-selling car • 87% Model Y and 13% Model 3 • -15% vs. November last year and +35% compared to August the second month of the previous quarter • Last three months +41.0% vs. June - August • Year-to-date +4% over same period last year • Year-to-date is 77% or 9.3/12 of last year's total",
+      "link": "https://www.google.com/goto?url=CAESoQEBxCJF19PWe5oFq6ExacaSxl4sJP1f1ClBesxr1Jpif_UGQd-j_6r3ARXtwq1_5BQxicPLV4RrhszAlFHm-rAXq4SY9EFowL6rhLVZNpwtdoVVt0mraiZV4renWP9yYdft5gjg04-0QehJAeymaV-MANcrzn4qOGO-ZGPPf4d3LWK9kW6-Mr-iJjBzsaBB4AJJ7-hYt2XAUyiLGXyLEeyyPA&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "piloly",
+      "author_description": "Tesla data visualization & investor",
+      "source": "X",
+      "date": "12 hours ago",
       "duration": null,
-      "extensions": [],
+      "extensions": [
+        "170+ likes"
+      ],
       "thumbnail": null
     },
     {
       "position": 10,
-      "title": "TESLA MODEL Y PREMIUM || Still As Good As It Gets? [Car Review]",
-      "link": "https://www.google.com/goto?url=CAESZwHEIkXXYDq1qxkpUaAM-0pfyGUVAZytUzhbZHB15nIK-gG4oYKhqXAA7CkNREWnT7AYDdiOohZtt3naFLllQyheu_rxiKLLIqBaZT16TJc20AIw7xJvopX3Jee3XnlmC0jtVYviAAc&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "Reygan's Rides",
-      "author_description": "Mobility channel featuring vehicles",
-      "source": "YouTube",
-      "date": "3 days ago",
-      "duration": "19:24",
+      "title": "Tesla Model Y just finished November as the #1 car in both Norway and France Norway 🇳🇴 • Tesla finished as the #1 brand with 4,375 registrations • Model Y was the country's #1 car with 3,375 registrations • Norway registered a record 20,669 new cars for November • Roughly 98% of new cars registered were fully electric France 🇫🇷 • Model Y was the country's best-selling car with 8,692 registrations • Tesla registrations surged 478.9% year over year • Model Y also topped France in August and September Tesla continues to attract customers across very different European markets, from the world's most EV-heavy markets to Europe's largest mainstream automotive markets. Two very different markets, same result: Tesla Model Y on top",
+      "link": "https://www.google.com/goto?url=CAESogEBxCJF17-S4MrdxquIUVx337JhqtpKCuiYOUH4Ppsq5JM5qqrP_TMJnsf-KufASI3ruX09eU4AedpomHnSQnNylUZhpnVoir6eZbYb0vxoTgH6PbvC-7G6Q1kobPX85Xev98xdZ3dLSGDFxNihQewrC4ykgUltEUqloRfHL-cHYA6EK2i5PXp8zaY0aYBOpWio9p0reB8sdk8a9FM9WwiFGTc&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "XFreeze",
+      "author_description": "Social networking service",
+      "source": "X",
+      "date": "14 hours ago",
+      "duration": null,
       "extensions": [
-        "18.6K+ views"
+        "150+ likes"
       ],
       "thumbnail": null
     },
     {
       "position": 11,
-      "title": "Tesla Model Y just finished November as the #1 car in both Norway and France Norway 🇳🇴 • Tesla finished as the #1 brand with 4,375 registrations • Model Y was the country's #1 car with 3,375 registrations • Norway registered a record 20,669 new cars for November • Roughly 98% of new cars registered were fully electric France 🇫🇷 • Model Y was the country's best-selling car with 8,692 registrations • Tesla registrations surged 478.9% year over year • Model Y also topped France in August and September Tesla continues to attract customers across very different European markets, from the world's most EV-heavy markets to Europe's largest mainstream automotive markets. Two very different markets, same result: Tesla Model Y on top",
-      "link": "https://www.google.com/goto?url=CAESogEBxCJF1yQFVvJQwvgEm394PqroBc_lF0SWA4hdO9P5Z8IDOJQxz2AuIbdt00-Ec5m2EXqkMHsUaP54gwyF3Q_0FtiJe-Tk0_a0wyDs3CrRnhXERVjOssfaL-FWPBvVOjkeC5_sm73BFQaQZ0H_Hzr2gvX87IAl_HxCkuIsJUouFsFiAiE3essdgoiZTT9j4xxGOp9jSRYb4cwt9LM6Db5otDs&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "XFreeze",
-      "author_description": "Social networking service",
-      "source": "X",
-      "date": "9 hours ago",
-      "duration": null,
+      "title": "Tesla Model Y L vs Model Y Premium - What They Don't Tell You",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXyL4gp5NQh_AcE14bOuaqpcmkAtOqO-Y-lFPeDynFaNu65quyTFg6SNTQTRatGYytMfo_VmpzHieT-k2KslPj0P25n-IOPYafnxjQnmCTiyeBJn0abD6Hh_NaiZ1AzU1nIUM&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "Gjeebs",
+      "author_description": "Car enthusiast",
+      "source": "YouTube",
+      "date": "5 days ago",
+      "duration": "29:05",
       "extensions": [
-        "120+ likes"
+        "256.1K+ views"
       ],
       "thumbnail": null
     },
     {
       "position": 12,
-      "title": "Here’s the five things you need to know about the all-new Tesla Model Y L! Full review coming soon.",
-      "link": "https://www.google.com/goto?url=CAESywEBxCJF1-OuYoyD5uxuNsn899BADlrav1oHFFkPzyM690flWL-FB1zbP-EAosQgrrLM33AyXEYyIk5ApEPe6D1Q5plHe5QKmFLc8_LaVD8rYNn_oI0spf94m3qZJ0vYq2FW1FJ81NH4_KtS5andf2rlUlD4TwR-99xFFPGqcgQZJz4IdTprTk4EY0N0aYaxg2yYeQzgXQ4uuxsS616DzvuSKWfUIfTS_Bpe1FONIZz_5mL6QLCiGO1MCv-Zreah1bzx87_rIgrWg7079g&gsessionid=oMuKcFGaoAXbtAGAcorAp2scX8qH2HoZnxJVAvH9w1hfaLmLT45n6w",
-      "author": "MotorWeekTV",
-      "author_description": "Automotive program",
-      "source": "Facebook",
-      "date": "6 days ago",
-      "duration": "1:29",
-      "extensions": [
-        "190+ reactions"
-      ],
+      "title": "Tesla Model Y Long Range Dog Loading Solutions",
+      "link": "https://www.google.com/goto?url=CAESlAEBxCJF1xtI4nzFn5VXbaNsTS_5yO_HeY_LgMAAc9-MLz-RVV70McFAmHmcTBthnxvoBXxjKcEOiAgR7w5GW7AoVNfLA7LcMG-UwtMKgewirhv_KRy6cJWuAtsoDHiokyvz5WSe05cz_gSk2En8ZqsulGIlPloqHhTIunP1oB5qzLWGLUpB8h5-IBLMrXzjEzq9wS0A&gsessionid=z4LmSlW6_3pr84Ys8sHZc9sIC_ap_6V6fSzDC3SvSnSIl_2oE7BY1A",
+      "author": "Facebook",
+      "author_description": null,
+      "source": null,
+      "date": "3 hours ago",
+      "duration": null,
+      "extensions": [],
       "thumbnail": null
     }
   ],
@@ -714,19 +585,19 @@
   "things_to_know": [],
   "pagination": {
     "current": "1",
-    "next": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=10&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8NMDegQIPxAW",
+    "next": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=10&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8NMDegUIiwEQFg",
     "total_results": null,
     "total_pages": null,
     "page_no": {
-      "2": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=10&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAE",
-      "3": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=20&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAG",
-      "4": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=30&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAI",
-      "5": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=40&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAK",
-      "6": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=50&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAM",
-      "7": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=60&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAO",
-      "8": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=70&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAQ",
-      "9": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=80&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAS",
-      "10": "https://www.google.com/search?q=tesla+model+y&sca_esv=49bdcec4cccda363&gl=us&hl=en&sxsrf=AKL5yDhsbXy0RV-Eu-pjsnkNq5MOheka4Q:1796152902882&ei=Rh4Pa9qnNdz0i-gPnpO_qQk&start=90&sa=N&sstk=AYl2yk_UxklX8egpumw-Ep7xvOKp08Vm8qK5YtTip_gu_85FxyAvh_eonIytmUDEue5O4uWSBmslbY1-18k-0mOYzV5luS9NxQj-7g&ved=2ahUKEwja4vP99rKYAxVc-gIHHZ7JL5UQ8tMDegQIPxAU"
+      "2": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=10&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQBA",
+      "3": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=20&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQBg",
+      "4": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=30&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQCA",
+      "5": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=40&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQCg",
+      "6": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=50&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQDA",
+      "7": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=60&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQDg",
+      "8": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=70&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQEA",
+      "9": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=80&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQEg",
+      "10": "https://www.google.com/search?q=tesla+model+y&sca_esv=3266d77ad0295fb5&gl=us&hl=en&sxsrf=AKL5yDgbaFebkDf18xPxIYkW5b9GCD9H9Q:1796170158475&ei=rmEPa7G2HP-Qxc8P5f_fiAI&start=90&sa=N&sstk=AYl2yk8X3if7ejNuTAglmnoGJ9SU-QjEHPV3ssw4V5hoDrfgCte97W0-4FWCXP7EGKPepoVuyvuhYNbV25rneWVJyGqSgyTS7SqBwQ&ved=2ahUKEwixxYGit7OYAxV_SPEDHeX_FyEQ8tMDegUIiwEQFA"
     }
   }
 }
