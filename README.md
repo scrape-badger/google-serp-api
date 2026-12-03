@@ -21,6 +21,7 @@ A Google SERP API runs a Google search for you and returns the search engine res
 ## Contents
 
 - [Quick start](#quick-start)
+- [Free CLI tool: Google rank tracker](#free-cli-tool-google-rank-tracker)
 - [Endpoints](#endpoints)
 - [Common parameters](#common-parameters)
 - [Examples by endpoint](#examples-by-endpoint)
@@ -106,6 +107,65 @@ console.log(JSON.stringify(await response.json(), null, 2));
 
 Every endpoint below has the same three versions in [`examples/`](examples/), and the real response it returned is in [`output-samples/`](output-samples/).
 
+## Free CLI tool: Google rank tracker
+
+`scrape.py` checks where a domain ranks on Google for a list of keywords and saves one row per keyword, or every organic result when you leave out `--track`. Run it daily from cron and you have a rank history.
+
+```bash
+git clone https://github.com/scrape-badger/google-serp-api.git
+cd google-serp-api
+pip install -r requirements.txt
+export SCRAPEBADGER_API_KEY="your_api_key"
+python scrape.py "best crm software" "crm for startups" --track hubspot.com --out ranks.csv
+```
+
+More ways to run it:
+
+- `python scrape.py --keywords keywords.txt --track example.com --country gb --pages 2`: one keyword per line in keywords.txt, top 20 results in the UK
+- `python scrape.py "espresso machine" --location "Austin, Texas, United States" --device mobile --out serp.csv`: every organic result, as a mobile searcher in Austin sees them
+
+A real run, `python scrape.py "best crm software" "crm for startups" "free crm" --track hubspot.com --out cli-ranks.csv`, saved 3 rows ([full CSV](output-samples/cli-ranks.csv)). The first 3:
+
+| keyword | domain | position | link | checked_at |
+|---|---|---|---|---|
+| best crm software | hubspot.com | 6 | https://www.hubspot.com/comparisons/best-crm | 2026-12-03T08:11:48Z |
+| crm for startups | hubspot.com |  |  | 2026-12-03T08:11:48Z |
+| free crm | hubspot.com | 1 | https://www.hubspot.com/products/crm | 2026-12-03T08:11:48Z |
+
+Each keyword is one request per page of 10 results. One request costs 20 credits. Failed requests are not billed, and `--out file.json` saves JSON instead of CSV.
+
+<details>
+<summary>All options (<code>python scrape.py --help</code>)</summary>
+
+```text
+usage: scrape.py [-h] [--keywords KEYWORDS] [--track DOMAIN] [--pages PAGES] [--country COUNTRY]
+                 [--language LANGUAGE] [--location LOCATION] [--device {desktop,mobile}]
+                 [--out OUT]
+                 [keyword ...]
+
+Google organic results and rank tracking for a list of keywords.
+
+positional arguments:
+  keyword               keywords to search (or use --keywords FILE)
+
+options:
+  -h, --help            show this help message and exit
+  --keywords KEYWORDS   a text file with one keyword per line
+  --track DOMAIN        report this domain's position per keyword instead of every result, e.g.
+                        hubspot.com
+  --pages PAGES         pages of 10 results per keyword (default 1)
+  --country COUNTRY     country code for results (default us)
+  --language LANGUAGE   language code for results (default en)
+  --location LOCATION   search from a place, e.g. "Austin, Texas, United States"
+  --device {desktop,mobile}
+                        default desktop
+  --out OUT             output file, .csv or .json (default serp.csv)
+
+Example: python scrape.py "best crm software" --track hubspot.com --out ranks.csv
+```
+
+</details>
+
 ## Endpoints
 
 Base URL: `https://scrapebadger.com`. Authenticate with the `X-API-Key` header. Credits are charged only for successful requests.
@@ -177,7 +237,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (36 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (39 KB)
 
 ### Search Google from a city
 
@@ -216,7 +276,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-local.mjs) · [cURL](examples/curl/search-local.sh) · [Output sample](output-samples/search-local.json) (28 KB)
+[Node.js](examples/nodejs/search-local.mjs) · [cURL](examples/curl/search-local.sh) · [Output sample](output-samples/search-local.json) (27 KB)
 
 ### Search Google (Light, organic results only)
 
@@ -260,7 +320,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/light-search.mjs) · [cURL](examples/curl/light-search.sh) · [Output sample](output-samples/light-search.json) (14 KB)
+[Node.js](examples/nodejs/light-search.mjs) · [cURL](examples/curl/light-search.sh) · [Output sample](output-samples/light-search.json) (5 KB)
 
 ## Example output
 
@@ -270,26 +330,26 @@ A real response from `GET /v1/google/search`, trimmed to the first items of each
 {
   "search_information": {
     "query_displayed": "tesla model y",
-    "total_results": 106,
-    "time_taken": 0.42,
+    "total_results": 2480,
+    "time_taken": 0.37,
     "organic_results_state": "Results for exact spelling",
     "url": "https://www.google.com/search?q=tesla+model+y&gl=us&hl=en&num=10&oq=tesla+model+y&sourceid=chrome&ie=UTF-8"
   },
   "organic_results": [
     {
       "position": 1,
-      "title": "QOTD: Do You Dig the New Tesla Model Y?",
-      "link": "https://www.thetruthaboutcars.com/cars/question-of-the-day/qotd-do-you-dig-the-new-tesla-model-y-44511289",
-      "displayed_link": "https://www.thetruthaboutcars.com › question-of-the-day",
-      "snippet": "We've now seen the next Tesla Model Y. this one is pretty straightforward. Its $42,000 AWD Model Y After Nine Months",
+      "title": "Model Y – Electric Midsize SUV",
+      "link": "https://www.tesla.com/modely",
+      "displayed_link": "https://www.tesla.com › modely",
+      "snippet": "Learn about Model Y, a midsize electric SUV with award-winning safety, convenient technology features and seating for up to five.",
       "highlighted_keywords": [
-        "Its $42,000 AWD Model Y"
+        "Model Y"
       ],
-      "source": "thetruthaboutcars.com",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAb1BMVEX////sysvEOD3FP0Pv0dLGQ0e/GiG9ABHLWFzMXGDBJy3qw8TovL7JUVbhp6jfoKLdmpzKVFjAIynenqDAIii/Fx+8AAC+ChW+ERrmtbby2tu+CBTRb3LVgILITVHnuLq9AArZjY/25OT89f…",
+      "source": "tesla.com",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAMFBMVEVHcEzJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAADJAAAesVzGAAAAD3RSTlMAUN8sD8ly765CupmHHGCAdNj/AAAAx0lEQVQokXWR0RaEIAhEQVDU1P7/bxe0Ou…",
       "sitelinks": [],
       "inline_sitelinks": [],
-      "date": "Jan 13, 2025",
+      "date": null,
       "rich_snippet": null,
       "read_more_link": null,
       "rank": 1,
@@ -300,7 +360,7 @@ A real response from `GET /v1/google/search`, trimmed to the first items of each
   ],
   "related_questions": [
     {
-      "question": "How does the Model Y handle in snow?",
+      "question": "Why is Model Y so cheap?",
       "type": "ai_overview",
       "rank": 1,
       "title": null,

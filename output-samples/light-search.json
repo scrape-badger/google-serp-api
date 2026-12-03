@@ -1,271 +1,117 @@
 {
   "search_parameters": {
-    "location_requested": null,
-    "location_resolved": null,
-    "uule_requested": null,
     "gl_requested": "us",
     "domain_requested": "google.com",
-    "lat": null,
-    "lon": null,
-    "radius": null,
     "google_parameters": {
       "q": "python web scraping tutorial",
       "gl": "us",
       "hl": "en",
-      "num": "10",
-      "oq": "python web scraping tutorial",
-      "sourceid": "chrome",
-      "ie": "UTF-8",
-      "gbv": "1"
+      "num": "10"
     }
   },
   "search_metadata": {
-    "fetch_source": "eligible_pool",
-    "session_fingerprint": "c25a465b3e0724905fc2",
-    "observed_location": null,
-    "observed_exit_country": null,
     "requested_device": "desktop",
     "custom_user_agent": false,
-    "fast_fallback": false
+    "serp_quality": "ok",
+    "organic_results_source": "lightweight"
   },
   "search_information": {
     "query_displayed": "python web scraping tutorial",
-    "total_results": null,
-    "time_taken": null,
-    "organic_results_state": "Results for exact spelling",
-    "url": "https://www.google.com/search?q=python+web+scraping+tutorial&gl=us&hl=en&num=10&oq=python+web+scraping+tutorial&sourceid=chrome&ie=UTF-8&gbv=1"
+    "url": "https://www.google.com/search?q=python+web+scraping+tutorial&gl=us&hl=en&num=10"
   },
   "organic_results": [
     {
       "position": 1,
       "title": "A Practical Introduction to Web Scraping in Python",
       "link": "https://realpython.com/python-web-scraping-practical-introduction/",
-      "displayed_link": "realpython.com › python-web-scraping-practical-introduction",
-      "snippet": "Oct 26, 2026 · Get started with Python web scraping: parse data from websites and interact with HTML forms using Beautiful Soup and MechanicalSoup. Build Your First Web Scraper · Use an HTML Parser for Web...",
-      "highlighted_keywords": [],
-      "source": "realpython.com",
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Oct 26, 2026",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "displayed_link": "https://realpython.com › python-web-scraping-practical-introduction",
+      "snippet": "Oct 26, 2026·Get started with Python web scraping: parse data from websites and interact with HTML forms using Beautiful Soup and MechanicalSoup.",
       "rank": 1,
-      "page_rank": 1,
-      "link_token": null,
-      "retry_after_seconds": null
+      "page_rank": 1
     },
     {
       "position": 2,
-      "title": "Scraping Data from a Real Website | Web Scraping in Python",
-      "link": "https://www.youtube.com/watch?v=8dTpNajxaH0",
-      "displayed_link": "www.youtube.com › watch",
-      "snippet": "Jul 11, 2023 · Take my Full Python Course Here: https://bit.ly/48O581R In this Web Scraping tutorial we are going to be scraping data from a real website!",
-      "highlighted_keywords": [],
-      "source": "youtube.com",
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Jul 11, 2023",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Web Scraping with Python",
+      "link": "https://guides.lib.utexas.edu/web-scrapping/scraping-with-python",
+      "displayed_link": "https://guides.lib.utexas.edu › web-scrapping › scraping-with-python",
+      "snippet": "Jul 6, 2026·Are you interested in trying web scraping with Python but don't know where to start? Try our Google Colab notebook for a walkthrough on ...",
       "rank": 2,
-      "page_rank": 2,
-      "link_token": null,
-      "retry_after_seconds": null
+      "page_rank": 2
     },
     {
       "position": 3,
-      "title": "How to start Web scraping with python? : r/learnpython - Reddit",
-      "link": "https://www.google.com/goto?url=CAESlgEBxCJF1-1NVYeCYBhK8tRGI1Q9L5Z1vPvBUVwyOfj1poJ6Pgj7XTgiKGOT00pVUgHwIo1cvLwNRxeDnb6aAiAfQ7dF99dz0gxvJRzwe3_JarTFd7wHWgpb3I5GdoSjUXrFqygL0sDwCdoMSEE7Ldyl0hN2b3Ysj2A--bZJMYWsdfQ2msRiFlO9psFfcWGakfQq6D1XGcU",
-      "displayed_link": "www.reddit.com › learnpython › comments › how_to_start_web_scraping...",
-      "snippet": "Nov 23, 2021 · Learn the basic html elements that build up a website. Inspect the element on the webpage that you're trying to get data from. Step-by-step tutorial on Web Scraping with Python with code snippets Web Scraping with Python: Everything you need to know to get ... More results from www.reddit.com",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Nov 23, 2021",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Scraping Data from a Real Website | Web Scraping in Python",
+      "link": "https://www.youtube.com/watch?v=8dTpNajxaH0",
+      "displayed_link": "https://www.youtube.com › watch",
+      "snippet": "Jul 11, 2023·Take my Full Python Course Here: https://bit.ly/48O581R In this Web Scraping tutorial we are going to be scraping data from a real website!",
       "rank": 3,
-      "page_rank": 3,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU2xnRUJ4Q0pGMS0xTlZZZUNZQmhLOHRSR0kxUTlMNVoxdlB2QlVWd3lPZmoxcG9KNlBnajdYVGdpS0dPVDAwcFZVZ0h3SW8xY3ZMd05SeGVEbmI2YUFpQWZRN2RGOTlkejBneHZKUnp3ZTNfSmFyVEZkN3dIV2dwYjNJNUdkb1NqVVhyRnF5Z0wwc0R3Q2RvTVNFRTdMZHlsMGhOMmIzWXNqMkEtLWJaSk1ZV3NkZlEybXNSaUZsTzlwc0ZmY1dHYWtmUXE2RDFYR2NVfHx8.1ThMKOLWI-wTmWVSLxx9rA",
-      "retry_after_seconds": 0
+      "page_rank": 3
     },
     {
       "position": 4,
-      "title": "Web Scraping with Python - LibGuides at University of Texas at Austin",
-      "link": "https://www.google.com/goto?url=CAESewHEIkXXqRJSnwCYxtmh2fqPHVj0lCKlSlkDOUJ2tb6S3Rsz1CKCzdNGZ1C83SBRLkrZ-e9CTmllyVdUxVg1baOhWU7e5LgshDf0F7inuMhvNNweO4dzxjQVaf-5W2I1IJafx6YAlWVZzHMObVwwzpbZFXm894LOTZqFDA",
-      "displayed_link": "guides.lib.utexas.edu › web-scrapping › scraping-with-python",
-      "snippet": "Jul 6, 2026 · Are you interested in trying web scraping with Python but don't know where to start? Try our Google Colab notebook for a walkthrough on ...",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Jul 6, 2026",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Web Scraping using Python (and Beautiful Soup) - DataCamp",
+      "link": "https://www.datacamp.com/tutorial/web-scraping-using-python",
+      "displayed_link": "https://www.datacamp.com › tutorial › web-scraping-using-python",
+      "snippet": "Apr 21, 2025·Learn how to extract data from the web with Beautiful Soup, manipulate and clean data using Python's Pandas library, and data visualization ...",
       "rank": 4,
-      "page_rank": 4,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU2V3SEVJa1hYcVJKU253Q1l4dG1oMmZxUEhWajBsQ0tsU2xrRE9VSjJ0YjZTM1JzejFDS0N6ZE5HWjFDODNTQlJMa3JaLWU5Q1RtbGx5VmRVeFZnMWJhT2hXVTdlNUxnc2hEZjBGN2ludU1odk5Od2VPNGR6eGpRVmFmLTVXMkkxSUphZng2WUFsV1ZaekhNT2JWd3d6cGJaRlhtODk0TE9UWnFGREF8fHw.NuZwsk_FSKgjOUNlZun-Aw",
-      "retry_after_seconds": 0
+      "page_rank": 4
     },
     {
       "position": 5,
-      "title": "Web Scraping in Python - HBS Grid Documentation",
-      "link": "https://www.google.com/goto?url=CAESfAHEIkXXF3whup9jo2w04imhH1X-K7QUrgnK7Ab4Nf1M7ysOljZhpVXXTBnpVpfE00oLIyOGvBolGtOALGPBUTWu5HybMo1niqvKkHlokUoT3gm_p4CkRKe7GwFHUWXW3t-M1UFpbxCsWqLJ2BGwGsRQXA_NFWvKNCKE_34",
-      "displayed_link": "hbs-rcs.github.io › hbsgrid-docs › tutorials › PythonWebScrape",
-      "snippet": "This is an intermediate / advanced Python tutorial: Assumes knowledge of Python, including: lists dictionaries logical indexing iteration with for-loops",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": null,
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "How to start Web scraping with python? : r/learnpython - Reddit",
+      "link": "https://www.reddit.com/r/learnpython/comments/qzr8ir/how_to_start_web_scraping_with_python/",
+      "displayed_link": "https://www.reddit.com › r › learnpython › comments",
+      "snippet": "Nov 23, 2021·Learn the basic html elements that build up a website. Inspect the element on the webpage that you're trying to get data from.",
       "rank": 5,
-      "page_rank": 5,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU2ZBSEVJa1hYRjN3aHVwOWpvMncwNGltaEgxWC1LN1FVcmduSzdBYjROZjFNN3lzT2xqWmhwVlhYVEJucFZwZkUwMG9MSXlPR3ZCb2xHdE9BTEdQQlVUV3U1SHliTW8xbmlxdktrSGxva1VvVDNnbV9wNENrUktlN0d3RkhVV1hXM3QtTTFVRnBieENzV3FMSjJCR3dHc1JRWEFfTkZXdktOQ0tFXzM0fHx8.Y66W12M511Q6SzSZo3tSJw",
-      "retry_after_seconds": 0
+      "page_rank": 5
     },
     {
       "position": 6,
-      "title": "Python Web Scraping Tutorial - GeeksforGeeks",
-      "link": "https://www.google.com/goto?url=CAESfQHEIkXX5ov6_tU3Y-Chh-JxH2vAyzRqZCOXVpc3UT_WX3fmG74arTM3u-n5FB14XypSBwBGYwBkG-UI3TlVbRgQxuQG58s1REDdP68QYGOGburRe3oy1XJafjGHUqvGTLZf5GlLvLlnR6uImq9ee5Mnkpi-ipp7m7p59MVw",
-      "displayed_link": "www.geeksforgeeks.org › python › python-web-scraping-tutorial",
-      "snippet": "Dec 8, 2025 · In this tutorial, you'll learn how to use these Python tools to scrape data from websites and understand why Python 3 is a popular choice for ...",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Dec 8, 2025",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Web Scraping in Python - HBS Grid Documentation",
+      "link": "https://hbs-rcs.github.io/hbsgrid-docs/tutorials/PythonWebScrape/",
+      "displayed_link": "https://hbs-rcs.github.io › hbsgrid-docs › tutorials › PythonWebScrape",
+      "snippet": "This is an intermediate / advanced Python tutorial: Assumes knowledge of Python, including: lists dictionaries logical indexing iteration with for-loops",
       "rank": 6,
-      "page_rank": 6,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU2ZRSEVJa1hYNW92Nl90VTNZLUNoaC1KeEgydkF5elJxWkNPWFZwYzNVVF9XWDNmbUc3NGFyVE0zdS1uNUZCMTRYeXBTQndCR1l3QmtHLVVJM1RsVmJSZ1F4dVFHNThzMVJFRGRQNjhRWUdPR2J1clJlM295MVhKYWZqR0hVcXZHVExaZjVHbEx2TGxuUjZ1SW1xOWVlNU1ua3BpLWlwcDdtN3A1OU1Wd3x8fA.wgOxrckpu8W2Ii7YqboUlA",
-      "retry_after_seconds": 0
+      "page_rank": 6
     },
     {
       "position": 7,
-      "title": "Advanced Web Scraping Tutorial! (w/ Python Beautiful Soup Library)",
-      "link": "https://www.google.com/goto?url=CAESZgHEIkXXYS3aTqRbEOaDLAo7unbc_A2BcjA3V3Tyc6oaXe7FWtQ2dfKN2g9xWxXmQyu7JntbbZZOZS3NbUpntj1ktCxGMnqu59Bdqs0mM8clpcqgVNXDx7Kp6pvPzYIDDUrvU8aupA",
-      "displayed_link": "www.youtube.com › watch",
-      "snippet": "Jun 8, 2024 · Setting up and understanding the HTML structure of a web page · Extracting data using Beautiful Soup and handling dynamic content · Implementing ...",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Jun 8, 2024",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Python Web Scraping Tutorial: Complete Guide with Code ...",
+      "link": "https://scrapebadger.com/blog/python-web-scraping-tutorial-complete-guide-with-code-examples-2026",
+      "displayed_link": "https://scrapebadger.com › blog › python-web-scraping-tutorial-complete-guide-with-code-examples-2026",
+      "snippet": "Apr 15, 2026·This 2026 Python tutorial teaches web scraping that survives modern JavaScript rendering, anti-bot defenses, and complex auth, covering which ...",
       "rank": 7,
-      "page_rank": 7,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU1pnSEVJa1hYWVMzYVRxUmJFT2FETEFvN3VuYmNfQTJCY2pBM1YzVHljNm9hWGU3Rld0UTJkZktOMmc5eFd4WG1ReXU3Sm50YmJaWk9aUzNOYlVwbnRqMWt0Q3hHTW5xdTU5QmRxczBtTThjbHBjcWdWTlhEeDdLcDZwdlB6WUlERFVydlU4YXVwQXx8fA.0N3V1xllZ33F_XO7fLk79w",
-      "retry_after_seconds": 0
+      "page_rank": 7
     },
     {
       "position": 8,
-      "title": "The Complete Guide to Python Web Scraping: Requests, Playwright ...",
-      "link": "https://www.google.com/goto?url=CAESeQHEIkXXKuxFPgenQbY4rA3BMFVoI3K1j2SejA2dCNVU9HGvZCTAsLrOUjubkR5qNw43F9pqaQa_nc9XxAuHkjMUPn1-Hm7g1sWJgPsUDyVtXBib57baPsDZ-I0nJlSgjN7QVOhYxVTRlGl6yx-nbU118KRQtXT43mk",
-      "displayed_link": "www.scrapingbee.com › Blog",
-      "snippet": "Nov 16, 2026 · Learn web scraping with Python step by step, from your first Requests script to Playwright, Scrapy and a scraping API. Getting started with Python... · How to scale Python web...",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Nov 16, 2026",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Learn Web Scraping with Python from Scratch - Udemy",
+      "link": "https://www.udemy.com/course/web-scraping-python-tutorial/?srsltid=AY6E960SPZRqwrM4ohYM8iMaGMMGC2ElaHWH2PNENycyyNOzPTWxB2qS",
+      "displayed_link": "https://www.udemy.com › course › web-scraping-python-tutorial",
+      "snippet": "What you'll learn ... Installing Python Web Scraping libraries, BeautifulSoup & Requests. Extracting URLs from a webpage. Scraping text data from a webpage.",
       "rank": 8,
-      "page_rank": 8,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU2VRSEVJa1hYS3V4RlBnZW5RYlk0ckEzQk1GVm9JM0sxajJTZWpBMmRDTlZVOUhHdlpDVEFzTHJPVWp1YmtSNXFOdzQzRjlwcWFRYV9uYzlYeEF1SGtqTVVQbjEtSG03ZzFzV0pnUHNVRHlWdFhCaWI1N2JhUHNEWi1JMG5KbFNnak43UVZPaFl4VlRSbEdsNnl4LW5iVTExOEtSUXRYVDQzbWt8fHw.LMImauQnw-hU7n1X_45sfA",
-      "retry_after_seconds": 0
+      "page_rank": 8
     },
     {
       "position": 9,
-      "title": "Web Scraping using Python (and Beautiful Soup) - DataCamp",
-      "link": "https://www.google.com/goto?url=CAESdgHEIkXXBmRqKa7uos7YzXODqQdbYQl1js3vAWA7w9t2w4WGtotO0w4MyQscRZ_c3a2mLMhIhAnpZClBZxZoQnP5lXBqvaJWYjYajS53nqCiodm3nYGlArvgWfMiKk_Qxj0aIUq8ygdP3jvSjYG4Jj0jR_lgFvw",
-      "displayed_link": "www.datacamp.com › Tutorials › Python",
-      "snippet": "Apr 21, 2025 · Learn how to extract data from the web with Beautiful Soup, manipulate and clean data using Python's Pandas library, and data visualization ... Web Scraping Using Python... · Web Scraping Using Beautiful... · Data Manipulation And...",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": "Apr 21, 2025",
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Python Web Scraping Tutorial - GeeksforGeeks",
+      "link": "https://www.geeksforgeeks.org/python/python-web-scraping-tutorial/",
+      "displayed_link": "https://www.geeksforgeeks.org › python › python-web-scraping-tutorial",
+      "snippet": "Dec 8, 2025·Web scraping is the process of extracting data from websites automatically. Python is widely used for web scraping because of its easy syntax ...",
       "rank": 9,
-      "page_rank": 9,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU2RnSEVJa1hYQm1ScUthN3VvczdZelhPRHFRZGJZUWwxanMzdkFXQTd3OXQydzRXR3RvdE8wdzRNeVFzY1JaX2MzYTJtTE1oSWhBbnBaQ2xCWnhab1FuUDVsWEJxdmFKV1lqWWFqUzUzbnFDaW9kbTNuWUdsQXJ2Z1dmTWlLa19ReGowYUlVcTh5Z2RQM2p2U2pZRzRKajBqUl9sZ0Z2d3x8fA.Kea8_oc7XTFlqn1-RtUQeA",
-      "retry_after_seconds": 0
+      "page_rank": 9
     },
     {
       "position": 10,
-      "title": "Learn Web Scraping with Python from Scratch - Udemy",
-      "link": "https://www.google.com/goto?url=CAEStgEBxCJF1_KImXmITxD0ftWepgigY_pwrpjPfBNZEFBFLU1wXcFsIECWa1rI37OOUb1WA3pXYTyJEEX00XDorqPKuckMqSCaG_D9YxIbWQGn5AmDXPlfFAKAAnWGpPZ5L4GHAQD81UWJsBj0SjQkOuFLdmJlBEJFAfZmR-AbCdSlakq-QHdtM97ypcsn63OL_x29gFkbHwNoE_m12_82M6xVtIVTI6Oo2WtL4fTwj2v_ZzzdajhhfA",
-      "displayed_link": "www.udemy.com › course › web-scraping-python-tutorial",
-      "snippet": "What you'll learn ... Installing Python Web Scraping libraries, BeautifulSoup & Requests. Extracting URLs from a webpage. Scraping text data from a webpage.",
-      "highlighted_keywords": [],
-      "source": null,
-      "favicon": null,
-      "sitelinks": [],
-      "inline_sitelinks": [],
-      "date": null,
-      "rich_snippet": null,
-      "read_more_link": null,
+      "title": "Advanced Web Scraping Tutorial! (w/ Python Beautiful Soup ...",
+      "link": "https://www.youtube.com/watch?v=DcI_AZqfZVc",
+      "displayed_link": "https://www.youtube.com › watch",
+      "snippet": "Jun 8, 2024·Setting up and understanding the HTML structure of a web page · Extracting data using Beautiful Soup and handling dynamic content · Implementing ...",
       "rank": 10,
-      "page_rank": 10,
-      "link_token": "sbl1.MTc5NjE3MDE2NXx8Q0FFU3RnRUJ4Q0pGMV9LSW1YbUlUeEQwZnRXZXBnaWdZX3B3cnBqUGZCTlpFRkJGTFUxd1hjRnNJRUNXYTFySTM3T09VYjFXQTNwWFlUeUpFRVgwMFhEb3JxUEt1Y2tNcVNDYUdfRDlZeEliV1FHbjVBbURYUGxmRkFLQUFuV0dwUFo1TDRHSEFRRDgxVVdKc0JqMFNqUWtPdUZMZG1KbEJFSkZBZlptUi1BYkNkU2xha3EtUUhkdE05N3lwY3NuNjNPTF94MjlnRmtiSHdOb0VfbTEyXzgyTTZ4VnRJVlRJNk9vMld0TDRmVHdqMnZfWnp6ZGFqaGhmQXx8fA.HjItc-VQYYfcWLyOxGAlBQ",
-      "retry_after_seconds": 0
-    }
-  ],
-  "related_searches": [
-    {
-      "query": "Web scraping using Python BeautifulSoup",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Web+scraping+using+Python+BeautifulSoup&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEAI"
-    },
-    {
-      "query": "Web scraping with Python PDF",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Web+scraping+with+Python+PDF&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEAQ"
-    },
-    {
-      "query": "Web scraping Python W3Schools",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Web+scraping+Python+W3Schools&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEAY"
-    },
-    {
-      "query": "Python web scraping library",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Python+web+scraping+library&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEAg"
-    },
-    {
-      "query": "Web scraping Python projects with source code",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Web+scraping+Python+projects+with+source+code&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEAo"
-    },
-    {
-      "query": "Selenium web scraping Python",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Selenium+web+scraping+Python&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEAw"
-    },
-    {
-      "query": "Web scraping python GitHub",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Web+scraping+python+GitHub&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEA4"
-    },
-    {
-      "query": "Python Scrapy",
-      "link": "https://www.google.com/search?sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&q=Python+Scrapy&sa=X&ved=2ahUKEwju0Pykt7OYAxWar1YBHVQnIkUQ1QJ6BAgNEBA"
+      "page_rank": 10
     }
   ],
   "pagination": {
-    "current": "1",
-    "next": "https://www.google.com/search?q=python+web+scraping+tutorial&sca_esv=3266d77ad0295fb5&gl=us&hl=en&gbv=1&sxsrf=AKL5yDjIKKdI7MAKZMxsMA0cp5hssyWfdg:1796170164695&ei=tGEPa-6mKZrf2roP1M6IqQQ&start=10&sa=N",
-    "total_results": null,
-    "total_pages": null,
-    "page_no": {}
+    "current": "1"
   }
 }
