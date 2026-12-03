@@ -280,7 +280,7 @@ print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 
 ### Search Google (Light, organic results only)
 
-Organic results and related searches only. Costs 10 credits per successful uncached request, compared with 20 credits for regular Google Search. Light always skips rich SERP blocks; mode and ai_overview cannot enable them.
+Google web results only: organic results, each with the result's own URL.
 
 `GET /v1/google/light/search` · Credits: 10 · [Docs](https://docs.scrapebadger.com/api-reference/endpoint/google/light-search?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=google-serp-api)
 
@@ -458,7 +458,7 @@ Search results are public, and collecting public data is generally lawful in mos
 <details>
 <summary><b>What's in the response?</b></summary>
 
-Organic results (position, title, link, displayed link, snippet, sitelinks), ads, AI Overview, People Also Ask, knowledge graph, local results, top stories, videos and related searches, whichever Google shows for the query. The Light endpoint returns only organic results and related searches.
+Organic results (position, title, link, displayed link, snippet, sitelinks), ads, AI Overview, People Also Ask, knowledge graph, local results, top stories, videos and related searches, whichever Google shows for the query. The Light endpoint returns only organic results, and each result's `link` is the result's own URL.
 
 </details>
 
@@ -479,7 +479,7 @@ Any country and language Google supports, via `gl` and `hl`, any Google domain v
 <details>
 <summary><b>How fast is it, and are there rate limits?</b></summary>
 
-Most searches answer in 2 to 4 seconds; Light is faster. There's no per-minute cap: you can run as many requests in parallel as your plan's max concurrency allows, and a request over it gets `429` without being billed.
+Most searches answer in 2 to 4 seconds; Light typically answers in about 1 second. There's no per-minute cap: you can run as many requests in parallel as your plan's max concurrency allows, and a request over it gets `429` without being billed.
 
 </details>
 
